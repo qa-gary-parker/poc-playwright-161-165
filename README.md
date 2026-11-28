@@ -17,7 +17,7 @@
 
 - Tools: Playwright 1.65.1 (Chromium, headless), Node v24.14.1, macOS (Darwin 24.6.0, arm64), Apple M4 Max with 14 cores. The encoder comparison also installs Playwright 1.63.0 and 1.64.1. Every results file records these in `meta`.
 - The version after each feature is the release that added it, from the Playwright release notes. Everything ran on 1.65.1, except the encoder comparison.
-- Each experiment is one folder in `experiments/` and one runner in `scripts/`. A runner starts `npx playwright test` once per run, reads the JSON report, and writes `results/<experiment>.json` with a `summary` and one row per run.
+- Each experiment is one folder in `experiments/` and one runner in `scripts/`. A runner starts `npx playwright test` once per run, reads the JSON report, and writes `results/<experiment>.json` with one row per run and a `summary` (the quarantine file has rows only).
 - `lib/state-server.mjs` stands in for a shared test environment. It counts the tests in flight and holds one settings value and a key-value store. The tests of the retries, locks and shuffle experiments call it over HTTP and sleep; they open no browser.
 - Wall time is the time of the whole `npx playwright test` process. In the retries, locks, trace and encoder experiments, every arm runs once per repeat, in turn.
 
