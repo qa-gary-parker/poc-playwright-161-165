@@ -1,0 +1,1797 @@
+{
+ "meta": {
+  "playwright": "1.65.1",
+  "node": "v24.14.1",
+  "os": "darwin 24.6.0 arm64",
+  "cpu": "Apple M4 Max, 14 cores",
+  "loadAverage": 5.6,
+  "date": "2026-11-28",
+  "modeRuns": {
+   "tests": 10,
+   "attemptsPerRun": 15,
+   "workers": 4,
+   "retries": 2,
+   "repeats": 3
+  },
+  "versionRuns": {
+   "test": "two passes over the task board in one recording",
+   "versions": [
+    "1.63.0",
+    "1.64.1",
+    "1.65.1"
+   ],
+   "repeats": 5,
+   "order": "every version and arm once per repeat"
+  }
+ },
+ "summary": {
+  "modes": [
+   {
+    "mode": "off",
+    "runs": 3,
+    "exitCodes": [
+     1
+    ],
+    "attempts": [
+     15
+    ],
+    "videosPerRun": [
+     0,
+     0,
+     0
+    ],
+    "keptByKind": {},
+    "sameKindsEveryRun": true,
+    "medianVideoBytes": 0,
+    "medianWallMs": 21704
+   },
+   {
+    "mode": "on",
+    "runs": 3,
+    "exitCodes": [
+     1
+    ],
+    "attempts": [
+     15
+    ],
+    "videosPerRun": [
+     15,
+     15,
+     15
+    ],
+    "keptByKind": {
+     "passing test, attempt 1 (passed)": 7,
+     "failing test, attempt 1 (failed)": 2,
+     "failing test, attempt 2 (failed)": 2,
+     "failing test, attempt 3 (failed)": 2,
+     "flaky test, attempt 1 (failed)": 1,
+     "flaky test, attempt 2 (passed)": 1
+    },
+    "sameKindsEveryRun": true,
+    "medianVideoBytes": 4538336,
+    "medianWallMs": 28433
+   },
+   {
+    "mode": "retain-on-failure",
+    "runs": 3,
+    "exitCodes": [
+     1
+    ],
+    "attempts": [
+     15
+    ],
+    "videosPerRun": [
+     7,
+     7,
+     7
+    ],
+    "keptByKind": {
+     "failing test, attempt 1 (failed)": 2,
+     "failing test, attempt 2 (failed)": 2,
+     "failing test, attempt 3 (failed)": 2,
+     "flaky test, attempt 1 (failed)": 1
+    },
+    "sameKindsEveryRun": true,
+    "medianVideoBytes": 2002424,
+    "medianWallMs": 23384
+   },
+   {
+    "mode": "on-first-retry",
+    "runs": 3,
+    "exitCodes": [
+     1
+    ],
+    "attempts": [
+     15
+    ],
+    "videosPerRun": [
+     3,
+     3,
+     3
+    ],
+    "keptByKind": {
+     "failing test, attempt 2 (failed)": 2,
+     "flaky test, attempt 2 (passed)": 1
+    },
+    "sameKindsEveryRun": true,
+    "medianVideoBytes": 808073,
+    "medianWallMs": 22181
+   },
+   {
+    "mode": "on-all-retries",
+    "runs": 3,
+    "exitCodes": [
+     1
+    ],
+    "attempts": [
+     15
+    ],
+    "videosPerRun": [
+     5,
+     5,
+     5
+    ],
+    "keptByKind": {
+     "failing test, attempt 2 (failed)": 2,
+     "failing test, attempt 3 (failed)": 2,
+     "flaky test, attempt 2 (passed)": 1
+    },
+    "sameKindsEveryRun": true,
+    "medianVideoBytes": 1395440,
+    "medianWallMs": 25182
+   },
+   {
+    "mode": "retain-on-first-failure",
+    "runs": 3,
+    "exitCodes": [
+     1
+    ],
+    "attempts": [
+     15
+    ],
+    "videosPerRun": [
+     3,
+     3,
+     3
+    ],
+    "keptByKind": {
+     "failing test, attempt 1 (failed)": 2,
+     "flaky test, attempt 1 (failed)": 1
+    },
+    "sameKindsEveryRun": true,
+    "medianVideoBytes": 815377,
+    "medianWallMs": 24285
+   },
+   {
+    "mode": "retain-on-failure-and-retries",
+    "runs": 3,
+    "exitCodes": [
+     1
+    ],
+    "attempts": [
+     15
+    ],
+    "videosPerRun": [
+     8,
+     8,
+     8
+    ],
+    "keptByKind": {
+     "failing test, attempt 1 (failed)": 2,
+     "failing test, attempt 2 (failed)": 2,
+     "failing test, attempt 3 (failed)": 2,
+     "flaky test, attempt 1 (failed)": 1,
+     "flaky test, attempt 2 (passed)": 1
+    },
+    "sameKindsEveryRun": true,
+    "medianVideoBytes": 1943083,
+    "medianWallMs": 20120
+   }
+  ],
+  "versions": [
+   {
+    "playwright": "1.63.0",
+    "runs": 5,
+    "codec": [
+     "vp8"
+    ],
+    "size": [
+     "800x450"
+    ],
+    "medianBytes": 282889,
+    "medianSeconds": 6.28,
+    "medianFrames": 157,
+    "medianBytesPerSecond": 44991,
+    "medianTestMsVideoOff": 5763,
+    "medianTestMsVideoOn": 5380
+   },
+   {
+    "playwright": "1.64.1",
+    "runs": 5,
+    "codec": [
+     "vp9"
+    ],
+    "size": [
+     "800x450"
+    ],
+    "medianBytes": 446103,
+    "medianSeconds": 6.04,
+    "medianFrames": 151,
+    "medianBytesPerSecond": 71952,
+    "medianTestMsVideoOff": 6156,
+    "medianTestMsVideoOn": 5163
+   },
+   {
+    "playwright": "1.65.1",
+    "runs": 5,
+    "codec": [
+     "vp9"
+    ],
+    "size": [
+     "800x450"
+    ],
+    "medianBytes": 474931,
+    "medianSeconds": 6.64,
+    "medianFrames": 166,
+    "medianBytesPerSecond": 71330,
+    "medianTestMsVideoOff": 5604,
+    "medianTestMsVideoOn": 5715
+   }
+  ]
+ },
+ "modes": [
+  {
+   "mode": "off",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 27762,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 0,
+   "webmFilesOnDisk": 0,
+   "videoBytes": 0,
+   "keptByKind": {},
+   "kept": []
+  },
+  {
+   "mode": "off",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 21263,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 0,
+   "webmFilesOnDisk": 0,
+   "videoBytes": 0,
+   "keptByKind": {},
+   "kept": []
+  },
+  {
+   "mode": "off",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 21704,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 0,
+   "webmFilesOnDisk": 0,
+   "videoBytes": 0,
+   "keptByKind": {},
+   "kept": []
+  },
+  {
+   "mode": "on",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 28433,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 15,
+   "webmFilesOnDisk": 15,
+   "videoBytes": 4370509,
+   "keptByKind": {
+    "passing test, attempt 1 (passed)": 7,
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "passes 1",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 268629
+    },
+    {
+     "test": "passes 2",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 268951
+    },
+    {
+     "test": "passes 3",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 281855
+    },
+    {
+     "test": "passes 4",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 304943
+    },
+    {
+     "test": "passes 5",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 437250
+    },
+    {
+     "test": "passes 6",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 299989
+    },
+    {
+     "test": "passes 7",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 288402
+    },
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 309215
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 280517
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 262875
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 232655
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 277280
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 288941
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 277974
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 291033
+    }
+   ]
+  },
+  {
+   "mode": "on",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 22561,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 15,
+   "webmFilesOnDisk": 15,
+   "videoBytes": 4538336,
+   "keptByKind": {
+    "passing test, attempt 1 (passed)": 7,
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "passes 1",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 352119
+    },
+    {
+     "test": "passes 2",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 258352
+    },
+    {
+     "test": "passes 3",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 344246
+    },
+    {
+     "test": "passes 4",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 323249
+    },
+    {
+     "test": "passes 5",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 289799
+    },
+    {
+     "test": "passes 6",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 307960
+    },
+    {
+     "test": "passes 7",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 257142
+    },
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 291461
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 360447
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 289676
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 287153
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 272537
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 281290
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 283060
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 339845
+    }
+   ]
+  },
+  {
+   "mode": "on",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 28560,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 15,
+   "webmFilesOnDisk": 15,
+   "videoBytes": 4786463,
+   "keptByKind": {
+    "passing test, attempt 1 (passed)": 7,
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "passes 1",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 300268
+    },
+    {
+     "test": "passes 2",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 297246
+    },
+    {
+     "test": "passes 3",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 298582
+    },
+    {
+     "test": "passes 4",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 232153
+    },
+    {
+     "test": "passes 5",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 291890
+    },
+    {
+     "test": "passes 6",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 259499
+    },
+    {
+     "test": "passes 7",
+     "attempt": 1,
+     "status": "passed",
+     "bytes": 323783
+    },
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 258110
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 309205
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 446096
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 280485
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 453877
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 288268
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 294210
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 452791
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-failure",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 23384,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 7,
+   "webmFilesOnDisk": 7,
+   "videoBytes": 2002424,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 273008
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 282879
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 284283
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 284186
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 309605
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 277258
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 291205
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-failure",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 21440,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 7,
+   "webmFilesOnDisk": 7,
+   "videoBytes": 2001257,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 297751
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 284752
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 276019
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 277614
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 295403
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 291036
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 278682
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-failure",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 27142,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 7,
+   "webmFilesOnDisk": 7,
+   "videoBytes": 2044434,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 381897
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 265824
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 291699
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 252794
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 296506
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 304668
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 251046
+    }
+   ]
+  },
+  {
+   "mode": "on-first-retry",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 22181,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 3,
+   "webmFilesOnDisk": 3,
+   "videoBytes": 833970,
+   "keptByKind": {
+    "failing test, attempt 2 (failed)": 2,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 279095
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 290010
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 264865
+    }
+   ]
+  },
+  {
+   "mode": "on-first-retry",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 29691,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 3,
+   "webmFilesOnDisk": 3,
+   "videoBytes": 808073,
+   "keptByKind": {
+    "failing test, attempt 2 (failed)": 2,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 262283
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 286132
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 259658
+    }
+   ]
+  },
+  {
+   "mode": "on-first-retry",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 22016,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 3,
+   "webmFilesOnDisk": 3,
+   "videoBytes": 803471,
+   "keptByKind": {
+    "failing test, attempt 2 (failed)": 2,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 290291
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 259869
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 253311
+    }
+   ]
+  },
+  {
+   "mode": "on-all-retries",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 25233,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 5,
+   "webmFilesOnDisk": 5,
+   "videoBytes": 1679220,
+   "keptByKind": {
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 438847
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 249556
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 409719
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 271978
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 309120
+    }
+   ]
+  },
+  {
+   "mode": "on-all-retries",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 22748,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 5,
+   "webmFilesOnDisk": 5,
+   "videoBytes": 1395440,
+   "keptByKind": {
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 238999
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 292286
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 280418
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 280869
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 302868
+    }
+   ]
+  },
+  {
+   "mode": "on-all-retries",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 25182,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 5,
+   "webmFilesOnDisk": 5,
+   "videoBytes": 1360861,
+   "keptByKind": {
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 289592
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 273044
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 264938
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 278961
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 254326
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-first-failure",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 22523,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 3,
+   "webmFilesOnDisk": 3,
+   "videoBytes": 808972,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 263423
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 260764
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 284785
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-first-failure",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 29391,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 3,
+   "webmFilesOnDisk": 3,
+   "videoBytes": 1239321,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 455783
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 508295
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 275243
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-first-failure",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 24285,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 3,
+   "webmFilesOnDisk": 3,
+   "videoBytes": 815377,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 286543
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 239586
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 289248
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-failure-and-retries",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 27960,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 8,
+   "webmFilesOnDisk": 8,
+   "videoBytes": 2403656,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 262604
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 280850
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 290645
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 290092
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 290150
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 417145
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 290421
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 281749
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-failure-and-retries",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 20120,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 8,
+   "webmFilesOnDisk": 8,
+   "videoBytes": 1943083,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 267654
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 236143
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 234784
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 246328
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 241565
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 225516
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 260273
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 230820
+    }
+   ]
+  },
+  {
+   "mode": "retain-on-failure-and-retries",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 18019,
+   "expected": 7,
+   "unexpected": 2,
+   "flaky": 1,
+   "skipped": 0,
+   "attempts": 15,
+   "videos": 8,
+   "webmFilesOnDisk": 8,
+   "videoBytes": 1879610,
+   "keptByKind": {
+    "failing test, attempt 1 (failed)": 2,
+    "failing test, attempt 2 (failed)": 2,
+    "failing test, attempt 3 (failed)": 2,
+    "flaky test, attempt 1 (failed)": 1,
+    "flaky test, attempt 2 (passed)": 1
+   },
+   "kept": [
+    {
+     "test": "fails 1",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 236435
+    },
+    {
+     "test": "fails 1",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 231131
+    },
+    {
+     "test": "fails 1",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 234575
+    },
+    {
+     "test": "fails 2",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 222094
+    },
+    {
+     "test": "fails 2",
+     "attempt": 2,
+     "status": "failed",
+     "bytes": 243740
+    },
+    {
+     "test": "fails 2",
+     "attempt": 3,
+     "status": "failed",
+     "bytes": 239873
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 1,
+     "status": "failed",
+     "bytes": 230535
+    },
+    {
+     "test": "passes on retry",
+     "attempt": 2,
+     "status": "passed",
+     "bytes": 241227
+    }
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "off",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 5763,
+   "recording": null
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "on",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 5420,
+   "recording": {
+    "codec": "vp8",
+    "width": 800,
+    "height": 450,
+    "frames": 160,
+    "seconds": 6.4,
+    "bytes": 287940
+   }
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "off",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 13601,
+   "recording": null
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "on",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 5145,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 148,
+    "seconds": 5.92,
+    "bytes": 424848
+   }
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "off",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 6524,
+   "recording": null
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "on",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 5715,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 166,
+    "seconds": 6.64,
+    "bytes": 443848
+   }
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "off",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 5695,
+   "recording": null
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "on",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 5185,
+   "recording": {
+    "codec": "vp8",
+    "width": 800,
+    "height": 450,
+    "frames": 154,
+    "seconds": 6.16,
+    "bytes": 282889
+   }
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "off",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 6118,
+   "recording": null
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "on",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 5117,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 151,
+    "seconds": 6.04,
+    "bytes": 443043
+   }
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "off",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 5526,
+   "recording": null
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "on",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 13832,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 369,
+    "seconds": 14.76,
+    "bytes": 662094
+   }
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "off",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 5506,
+   "recording": null
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "on",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 5315,
+   "recording": {
+    "codec": "vp8",
+    "width": 800,
+    "height": 450,
+    "frames": 156,
+    "seconds": 6.24,
+    "bytes": 301279
+   }
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "off",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 6211,
+   "recording": null
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "on",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 5361,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 158,
+    "seconds": 6.32,
+    "bytes": 449280
+   }
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "off",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 5186,
+   "recording": null
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "on",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 5063,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 149,
+    "seconds": 5.96,
+    "bytes": 425129
+   }
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "off",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 13047,
+   "recording": null
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "on",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 5380,
+   "recording": {
+    "codec": "vp8",
+    "width": 800,
+    "height": 450,
+    "frames": 157,
+    "seconds": 6.28,
+    "bytes": 281808
+   }
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "off",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 5704,
+   "recording": null
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "on",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 5304,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 155,
+    "seconds": 6.2,
+    "bytes": 446103
+   }
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "off",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 5801,
+   "recording": null
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "on",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 5720,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 166,
+    "seconds": 6.64,
+    "bytes": 474931
+   }
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "off",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 6052,
+   "recording": null
+  },
+  {
+   "requested": "1.63.0",
+   "playwright": "1.63.0",
+   "video": "on",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 5819,
+   "recording": {
+    "codec": "vp8",
+    "width": 800,
+    "height": 450,
+    "frames": 172,
+    "seconds": 6.88,
+    "bytes": 260292
+   }
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "off",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 6156,
+   "recording": null
+  },
+  {
+   "requested": "1.64.1",
+   "playwright": "1.64.1",
+   "video": "on",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 5163,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 150,
+    "seconds": 6,
+    "bytes": 448740
+   }
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "off",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 5604,
+   "recording": null
+  },
+  {
+   "requested": "1.65.1",
+   "playwright": "1.65.1",
+   "video": "on",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 5396,
+   "recording": {
+    "codec": "vp9",
+    "width": 800,
+    "height": 450,
+    "frames": 159,
+    "seconds": 6.36,
+    "bytes": 479258
+   }
+  }
+ ]
+}

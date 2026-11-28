@@ -1,0 +1,21 @@
+{
+  "name": "poc-playwright-161-165",
+  "version": "1.0.0",
+  "scripts": {
+    "retries": "node scripts/run-retries.mjs",
+    "locks": "node scripts/run-locks.mjs",
+    "shuffle": "node scripts/run-shuffle.mjs",
+    "quarantine": "node scripts/run-quarantine.mjs",
+    "trace": "node scripts/run-trace.mjs",
+    "video": "node scripts/run-video.mjs",
+    "control": "node scripts/run-control.mjs",
+    "summary": "node scripts/summarise.mjs",
+    "measure": "npm run retries && npm run locks && npm run shuffle && npm run quarantine && npm run trace && npm run video && npm run control && npm run summary"
+  },
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}

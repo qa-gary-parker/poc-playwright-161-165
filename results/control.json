@@ -1,0 +1,496 @@
+{
+ "meta": {
+  "playwright": "1.65.1",
+  "node": "v24.14.1",
+  "os": "darwin 24.6.0 arm64",
+  "cpu": "Apple M4 Max, 14 cores",
+  "loadAverage": 5.7,
+  "date": "2026-11-28",
+  "suite": "experiments/retries, SCENARIO=broken, BROKEN=0",
+  "tests": 96,
+  "workers": 8,
+  "retries": 2,
+  "runs": 50
+ },
+ "summary": {
+  "runs": 50,
+  "exitCodes": [
+   0
+  ],
+  "medianWallMs": 3744.5,
+  "minWallMs": 3602,
+  "maxWallMs": 11570,
+  "runsOver1p5TimesMedian": 4,
+  "wallMsOfThoseRuns": [
+   7921,
+   11570,
+   8648,
+   11414
+  ],
+  "runsWithFailedAttempts": 1,
+  "failedAttempts": 1,
+  "failedAttemptsByError": {
+   "TypeError: fetch failed": 1
+  },
+  "failedAttemptsInSlowRuns": 1
+ },
+ "runs": [
+  {
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 3946,
+   "runMs": 3350,
+   "attempts": 96,
+   "longestAttemptMs": 282,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 3656,
+   "runMs": 3223,
+   "attempts": 96,
+   "longestAttemptMs": 239,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 3664,
+   "runMs": 3219,
+   "attempts": 96,
+   "longestAttemptMs": 239,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 3743,
+   "runMs": 3250,
+   "attempts": 96,
+   "longestAttemptMs": 263,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 3602,
+   "runMs": 3162,
+   "attempts": 96,
+   "longestAttemptMs": 235,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 6,
+   "exit": 0,
+   "wallMs": 3767,
+   "runMs": 3332,
+   "attempts": 96,
+   "longestAttemptMs": 249,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 7,
+   "exit": 0,
+   "wallMs": 3716,
+   "runMs": 3270,
+   "attempts": 96,
+   "longestAttemptMs": 257,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 8,
+   "exit": 0,
+   "wallMs": 7921,
+   "runMs": 7486,
+   "attempts": 96,
+   "longestAttemptMs": 1927,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 9,
+   "exit": 0,
+   "wallMs": 4147,
+   "runMs": 3519,
+   "attempts": 96,
+   "longestAttemptMs": 258,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 10,
+   "exit": 0,
+   "wallMs": 3758,
+   "runMs": 3313,
+   "attempts": 96,
+   "longestAttemptMs": 266,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 11,
+   "exit": 0,
+   "wallMs": 3888,
+   "runMs": 3420,
+   "attempts": 96,
+   "longestAttemptMs": 311,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 12,
+   "exit": 0,
+   "wallMs": 4145,
+   "runMs": 3612,
+   "attempts": 96,
+   "longestAttemptMs": 248,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 13,
+   "exit": 0,
+   "wallMs": 3746,
+   "runMs": 3305,
+   "attempts": 96,
+   "longestAttemptMs": 240,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 14,
+   "exit": 0,
+   "wallMs": 3682,
+   "runMs": 3247,
+   "attempts": 96,
+   "longestAttemptMs": 243,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 15,
+   "exit": 0,
+   "wallMs": 3655,
+   "runMs": 3215,
+   "attempts": 96,
+   "longestAttemptMs": 245,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 16,
+   "exit": 0,
+   "wallMs": 3738,
+   "runMs": 3296,
+   "attempts": 96,
+   "longestAttemptMs": 260,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 17,
+   "exit": 0,
+   "wallMs": 3610,
+   "runMs": 3140,
+   "attempts": 96,
+   "longestAttemptMs": 254,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 18,
+   "exit": 0,
+   "wallMs": 3611,
+   "runMs": 3179,
+   "attempts": 96,
+   "longestAttemptMs": 227,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 19,
+   "exit": 0,
+   "wallMs": 3637,
+   "runMs": 3195,
+   "attempts": 96,
+   "longestAttemptMs": 255,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 20,
+   "exit": 0,
+   "wallMs": 11570,
+   "runMs": 11082,
+   "attempts": 97,
+   "longestAttemptMs": 6260,
+   "failedAttempts": [
+    {
+     "title": "31 steady",
+     "retry": 0,
+     "status": "failed",
+     "error": "TypeError: fetch failed"
+    }
+   ]
+  },
+  {
+   "repeat": 21,
+   "exit": 0,
+   "wallMs": 3860,
+   "runMs": 3249,
+   "attempts": 96,
+   "longestAttemptMs": 258,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 22,
+   "exit": 0,
+   "wallMs": 3810,
+   "runMs": 3330,
+   "attempts": 96,
+   "longestAttemptMs": 249,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 23,
+   "exit": 0,
+   "wallMs": 4040,
+   "runMs": 3451,
+   "attempts": 96,
+   "longestAttemptMs": 270,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 24,
+   "exit": 0,
+   "wallMs": 3898,
+   "runMs": 3455,
+   "attempts": 96,
+   "longestAttemptMs": 282,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 25,
+   "exit": 0,
+   "wallMs": 4139,
+   "runMs": 3686,
+   "attempts": 96,
+   "longestAttemptMs": 317,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 26,
+   "exit": 0,
+   "wallMs": 4008,
+   "runMs": 3492,
+   "attempts": 96,
+   "longestAttemptMs": 254,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 27,
+   "exit": 0,
+   "wallMs": 3750,
+   "runMs": 3310,
+   "attempts": 96,
+   "longestAttemptMs": 285,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 28,
+   "exit": 0,
+   "wallMs": 3736,
+   "runMs": 3246,
+   "attempts": 96,
+   "longestAttemptMs": 230,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 29,
+   "exit": 0,
+   "wallMs": 3653,
+   "runMs": 3197,
+   "attempts": 96,
+   "longestAttemptMs": 236,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 30,
+   "exit": 0,
+   "wallMs": 3611,
+   "runMs": 3176,
+   "attempts": 96,
+   "longestAttemptMs": 250,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 31,
+   "exit": 0,
+   "wallMs": 3687,
+   "runMs": 3243,
+   "attempts": 96,
+   "longestAttemptMs": 245,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 32,
+   "exit": 0,
+   "wallMs": 3694,
+   "runMs": 3253,
+   "attempts": 96,
+   "longestAttemptMs": 260,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 33,
+   "exit": 0,
+   "wallMs": 3847,
+   "runMs": 3405,
+   "attempts": 96,
+   "longestAttemptMs": 244,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 34,
+   "exit": 0,
+   "wallMs": 8648,
+   "runMs": 3491,
+   "attempts": 96,
+   "longestAttemptMs": 263,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 35,
+   "exit": 0,
+   "wallMs": 4096,
+   "runMs": 3609,
+   "attempts": 96,
+   "longestAttemptMs": 278,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 36,
+   "exit": 0,
+   "wallMs": 3664,
+   "runMs": 3217,
+   "attempts": 96,
+   "longestAttemptMs": 254,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 37,
+   "exit": 0,
+   "wallMs": 3864,
+   "runMs": 3408,
+   "attempts": 96,
+   "longestAttemptMs": 277,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 38,
+   "exit": 0,
+   "wallMs": 3733,
+   "runMs": 3243,
+   "attempts": 96,
+   "longestAttemptMs": 250,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 39,
+   "exit": 0,
+   "wallMs": 3668,
+   "runMs": 3224,
+   "attempts": 96,
+   "longestAttemptMs": 242,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 40,
+   "exit": 0,
+   "wallMs": 3821,
+   "runMs": 3284,
+   "attempts": 96,
+   "longestAttemptMs": 245,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 41,
+   "exit": 0,
+   "wallMs": 4443,
+   "runMs": 3974,
+   "attempts": 96,
+   "longestAttemptMs": 266,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 42,
+   "exit": 0,
+   "wallMs": 3624,
+   "runMs": 3157,
+   "attempts": 96,
+   "longestAttemptMs": 238,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 43,
+   "exit": 0,
+   "wallMs": 3631,
+   "runMs": 3147,
+   "attempts": 96,
+   "longestAttemptMs": 232,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 44,
+   "exit": 0,
+   "wallMs": 3701,
+   "runMs": 3255,
+   "attempts": 96,
+   "longestAttemptMs": 242,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 45,
+   "exit": 0,
+   "wallMs": 3851,
+   "runMs": 3424,
+   "attempts": 96,
+   "longestAttemptMs": 289,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 46,
+   "exit": 0,
+   "wallMs": 3699,
+   "runMs": 3246,
+   "attempts": 96,
+   "longestAttemptMs": 249,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 47,
+   "exit": 0,
+   "wallMs": 3623,
+   "runMs": 3190,
+   "attempts": 96,
+   "longestAttemptMs": 231,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 48,
+   "exit": 0,
+   "wallMs": 3693,
+   "runMs": 3261,
+   "attempts": 96,
+   "longestAttemptMs": 248,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 49,
+   "exit": 0,
+   "wallMs": 11414,
+   "runMs": 10964,
+   "attempts": 96,
+   "longestAttemptMs": 5805,
+   "failedAttempts": []
+  },
+  {
+   "repeat": 50,
+   "exit": 0,
+   "wallMs": 4037,
+   "runMs": 3369,
+   "attempts": 96,
+   "longestAttemptMs": 255,
+   "failedAttempts": []
+  }
+ ]
+}

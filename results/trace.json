@@ -1,0 +1,1858 @@
+{
+ "meta": {
+  "playwright": "1.65.1",
+  "node": "v24.14.1",
+  "os": "darwin 24.6.0 arm64",
+  "cpu": "Apple M4 Max, 14 cores",
+  "loadAverage": 8.5,
+  "date": "2026-11-28",
+  "test": "one pass over the task board: 26 actions, 14 assertions",
+  "workers": 1,
+  "repeats": 10,
+  "order": "every arm once per repeat"
+ },
+ "summary": [
+  {
+   "arm": "off",
+   "runs": 10,
+   "exitCodes": [
+    0
+   ],
+   "medianTestMs": 3715.5
+  },
+  {
+   "arm": "none",
+   "runs": 10,
+   "exitCodes": [
+    0
+   ],
+   "medianTestMs": 3732.5,
+   "medianZipBytes": 650165,
+   "medianBytes": {
+    "event logs": 9208,
+    "resources": 0,
+    "src": 924,
+    "screencast": 631677,
+    "aria": 0,
+    "screenshots": 0
+   },
+   "medianEntries": {
+    "screencast": 30,
+    "aria": 0,
+    "screenshots": 0
+   }
+  },
+  {
+   "arm": "dom",
+   "runs": 10,
+   "exitCodes": [
+    0
+   ],
+   "medianTestMs": 3802,
+   "medianZipBytes": 646309,
+   "medianBytes": {
+    "event logs": 22306,
+    "resources": 967,
+    "src": 924,
+    "screencast": 613340.5,
+    "aria": 0,
+    "screenshots": 0
+   },
+   "medianEntries": {
+    "screencast": 30,
+    "aria": 0,
+    "screenshots": 0
+   }
+  },
+  {
+   "arm": "aria",
+   "runs": 10,
+   "exitCodes": [
+    0
+   ],
+   "medianTestMs": 3733.5,
+   "medianZipBytes": 740304.5,
+   "medianBytes": {
+    "event logs": 10755.5,
+    "resources": 0,
+    "src": 924,
+    "screencast": 614228.5,
+    "aria": 90527,
+    "screenshots": 0
+   },
+   "medianEntries": {
+    "screencast": 30,
+    "aria": 105,
+    "screenshots": 0
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "runs": 10,
+   "exitCodes": [
+    0
+   ],
+   "medianTestMs": 4186.5,
+   "medianZipBytes": 754304,
+   "medianBytes": {
+    "event logs": 23844.5,
+    "resources": 967,
+    "src": 924,
+    "screencast": 613622.5,
+    "aria": 90527,
+    "screenshots": 0
+   },
+   "medianEntries": {
+    "screencast": 30,
+    "aria": 105,
+    "screenshots": 0
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "runs": 10,
+   "exitCodes": [
+    0
+   ],
+   "medianTestMs": 16072.5,
+   "medianZipBytes": 8137512,
+   "medianBytes": {
+    "event logs": 28251.5,
+    "resources": 967,
+    "src": 924,
+    "screencast": 2983533.5,
+    "aria": 0,
+    "screenshots": 5072323
+   },
+   "medianEntries": {
+    "screencast": 139,
+    "aria": 0,
+    "screenshots": 105
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "runs": 10,
+   "exitCodes": [
+    0
+   ],
+   "medianTestMs": 14804,
+   "medianZipBytes": 8269079.5,
+   "medianBytes": {
+    "event logs": 29548,
+    "resources": 967,
+    "src": 924,
+    "screencast": 3012309,
+    "aria": 90689.5,
+    "screenshots": 5068848.5
+   },
+   "medianEntries": {
+    "screencast": 140,
+    "aria": 105,
+    "screenshots": 105
+   }
+  }
+ ],
+ "runs": [
+  {
+   "arm": "off",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 3804,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 3706,
+   "zipBytes": 647326,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9194
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 628851
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 3374,
+   "zipBytes": 646057,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22299
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 613090
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 4495,
+   "zipBytes": 672864,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10690
+    },
+    "screencast": {
+     "entries": 27,
+     "bytes": 547424
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 3843,
+   "zipBytes": 731802,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23823
+    },
+    "screencast": {
+     "entries": 29,
+     "bytes": 591372
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 19679,
+   "zipBytes": 8018576,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28192
+    },
+    "screencast": {
+     "entries": 136,
+     "bytes": 2914185
+    },
+    "screenshots": {
+     "entries": 104,
+     "bytes": 5023875
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 1,
+   "exit": 0,
+   "testMs": 14230,
+   "zipBytes": 8197316,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29555
+    },
+    "screencast": {
+     "entries": 137,
+     "bytes": 2936373
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5072351
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90670
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 3515,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 4717,
+   "zipBytes": 565160,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9102
+    },
+    "screencast": {
+     "entries": 27,
+     "bytes": 547482
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 3978,
+   "zipBytes": 713707,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22283
+    },
+    "screencast": {
+     "entries": 33,
+     "bytes": 680051
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 10793,
+   "zipBytes": 740597,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10757
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 615190
+    },
+    "aria": {
+     "entries": 104,
+     "bytes": 89871
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 4176,
+   "zipBytes": 798927,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23781
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "screencast": {
+     "entries": 32,
+     "bytes": 657834
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 16150,
+   "zipBytes": 8119318,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28200
+    },
+    "screencast": {
+     "entries": 138,
+     "bytes": 2964484
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5073679
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 2,
+   "exit": 0,
+   "testMs": 15294,
+   "zipBytes": 8218895,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29422
+    },
+    "screencast": {
+     "entries": 138,
+     "bytes": 2961757
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5068445
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90669
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 3547,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 3488,
+   "zipBytes": 609178,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9182
+    },
+    "screencast": {
+     "entries": 29,
+     "bytes": 590950
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 3798,
+   "zipBytes": 669447,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22324
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 636455
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 3823,
+   "zipBytes": 740012,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10758
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 613799
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 3670,
+   "zipBytes": 753765,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23833
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 613090
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 14648,
+   "zipBytes": 8092220,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28311
+    },
+    "screencast": {
+     "entries": 137,
+     "bytes": 2937876
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5073313
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 3,
+   "exit": 0,
+   "testMs": 21140,
+   "zipBytes": 8244429,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29453
+    },
+    "screencast": {
+     "entries": 139,
+     "bytes": 2983073
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5072323
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90743
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 4039,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 3416,
+   "zipBytes": 653004,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9220
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 634503
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 3482,
+   "zipBytes": 690939,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22380
+    },
+    "screencast": {
+     "entries": 32,
+     "bytes": 657421
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 4184,
+   "zipBytes": 829578,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10901
+    },
+    "screencast": {
+     "entries": 34,
+     "bytes": 702282
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 4055,
+   "zipBytes": 754900,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23903
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 614155
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 15995,
+   "zipBytes": 8089870,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28126
+    },
+    "screencast": {
+     "entries": 137,
+     "bytes": 2936701
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5072323
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 4,
+   "exit": 0,
+   "testMs": 14129,
+   "zipBytes": 8331061,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29639
+    },
+    "screencast": {
+     "entries": 143,
+     "bytes": 3071687
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5069252
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90706
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 3682,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 3446,
+   "zipBytes": 609196,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9200
+    },
+    "screencast": {
+     "entries": 29,
+     "bytes": 590950
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 3072,
+   "zipBytes": 624407,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22256
+    },
+    "screencast": {
+     "entries": 29,
+     "bytes": 591718
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 3736,
+   "zipBytes": 762951,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10754
+    },
+    "screencast": {
+     "entries": 31,
+     "bytes": 636507
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 4367,
+   "zipBytes": 799096,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23949
+    },
+    "screencast": {
+     "entries": 32,
+     "bytes": 657835
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 19463,
+   "zipBytes": 8155706,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28303
+    },
+    "screencast": {
+     "entries": 140,
+     "bytes": 3002583
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5071395
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 5,
+   "exit": 0,
+   "testMs": 14751,
+   "zipBytes": 8259968,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29560
+    },
+    "screencast": {
+     "entries": 140,
+     "bytes": 3004138
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5066494
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90704
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 6,
+   "exit": 0,
+   "testMs": 3749,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 6,
+   "exit": 0,
+   "testMs": 3759,
+   "zipBytes": 653934,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9202
+    },
+    "screencast": {
+     "entries": 31,
+     "bytes": 635216
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 6,
+   "exit": 0,
+   "testMs": 3466,
+   "zipBytes": 690740,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22387
+    },
+    "screencast": {
+     "entries": 32,
+     "bytes": 657215
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 6,
+   "exit": 0,
+   "testMs": 3522,
+   "zipBytes": 739148,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10744
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 612949
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 6,
+   "exit": 0,
+   "testMs": 4464,
+   "zipBytes": 793486,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23940
+    },
+    "screencast": {
+     "entries": 31,
+     "bytes": 652469
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 6,
+   "exit": 0,
+   "testMs": 14349,
+   "zipBytes": 8161896,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28080
+    },
+    "screencast": {
+     "entries": 140,
+     "bytes": 3008036
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5072355
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 6,
+   "exit": 0,
+   "testMs": 18707,
+   "zipBytes": 8360661,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29665
+    },
+    "screencast": {
+     "entries": 144,
+     "bytes": 3100084
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5071334
+    },
+    "aria": {
+     "entries": 104,
+     "bytes": 89715
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 7,
+   "exit": 0,
+   "testMs": 3467,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 7,
+   "exit": 0,
+   "testMs": 3640,
+   "zipBytes": 654616,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9223
+    },
+    "screencast": {
+     "entries": 31,
+     "bytes": 635877
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 7,
+   "exit": 0,
+   "testMs": 4139,
+   "zipBytes": 580155,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22284
+    },
+    "screencast": {
+     "entries": 27,
+     "bytes": 547908
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 7,
+   "exit": 0,
+   "testMs": 3682,
+   "zipBytes": 675130,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10700
+    },
+    "screencast": {
+     "entries": 27,
+     "bytes": 549680
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 7,
+   "exit": 0,
+   "testMs": 4197,
+   "zipBytes": 709793,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23809
+    },
+    "screencast": {
+     "entries": 28,
+     "bytes": 569612
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 7,
+   "exit": 0,
+   "testMs": 20147,
+   "zipBytes": 8196521,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28395
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5067882
+    },
+    "screencast": {
+     "entries": 141,
+     "bytes": 3046584
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 7,
+   "exit": 0,
+   "testMs": 14857,
+   "zipBytes": 8278191,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29627
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5068235
+    },
+    "screencast": {
+     "entries": 140,
+     "bytes": 3020480
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90777
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 8,
+   "exit": 0,
+   "testMs": 3432,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 8,
+   "exit": 0,
+   "testMs": 3886,
+   "zipBytes": 631643,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9214
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 613148
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 8,
+   "exit": 0,
+   "testMs": 4151,
+   "zipBytes": 646054,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22310
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 613076
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 8,
+   "exit": 0,
+   "testMs": 3731,
+   "zipBytes": 716866,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10770
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "screencast": {
+     "entries": 29,
+     "bytes": 590876
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 8,
+   "exit": 0,
+   "testMs": 9818,
+   "zipBytes": 733921,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23849
+    },
+    "screencast": {
+     "entries": 29,
+     "bytes": 593465
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 8,
+   "exit": 0,
+   "testMs": 15440,
+   "zipBytes": 8223638,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28427
+    },
+    "screencast": {
+     "entries": 143,
+     "bytes": 3068698
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5072383
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 8,
+   "exit": 0,
+   "testMs": 14103,
+   "zipBytes": 8316691,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29504
+    },
+    "screencast": {
+     "entries": 142,
+     "bytes": 3054679
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5072291
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90675
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 9,
+   "exit": 0,
+   "testMs": 3790,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 9,
+   "exit": 0,
+   "testMs": 3770,
+   "zipBytes": 654034,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9223
+    },
+    "screencast": {
+     "entries": 31,
+     "bytes": 635295
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 9,
+   "exit": 0,
+   "testMs": 6716,
+   "zipBytes": 624623,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22362
+    },
+    "screencast": {
+     "entries": 29,
+     "bytes": 591828
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 9,
+   "exit": 0,
+   "testMs": 3621,
+   "zipBytes": 764174,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10792
+    },
+    "screencast": {
+     "entries": 31,
+     "bytes": 637692
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 9,
+   "exit": 0,
+   "testMs": 4266,
+   "zipBytes": 753634,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23843
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 612949
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 9,
+   "exit": 0,
+   "testMs": 15183,
+   "zipBytes": 8178938,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28194
+    },
+    "screencast": {
+     "entries": 141,
+     "bytes": 3024761
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5072323
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 9,
+   "exit": 0,
+   "testMs": 17532,
+   "zipBytes": 8096864,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29442
+    },
+    "screencast": {
+     "entries": 133,
+     "bytes": 2840982
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5068236
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90777
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "off",
+   "repeat": 10,
+   "exit": 0,
+   "testMs": 3972,
+   "zipBytes": null,
+   "parts": null
+  },
+  {
+   "arm": "none",
+   "repeat": 10,
+   "exit": 0,
+   "testMs": 3780,
+   "zipBytes": 676221,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 9255
+    },
+    "screencast": {
+     "entries": 32,
+     "bytes": 657215
+    }
+   }
+  },
+  {
+   "arm": "dom",
+   "repeat": 10,
+   "exit": 0,
+   "testMs": 3806,
+   "zipBytes": 646561,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 22302
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 613591
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "aria",
+   "repeat": 10,
+   "exit": 0,
+   "testMs": 3659,
+   "zipBytes": 740842,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 10729
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 614658
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    }
+   }
+  },
+  {
+   "arm": "dom+aria",
+   "repeat": 10,
+   "exit": 0,
+   "testMs": 4071,
+   "zipBytes": 754843,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 23846
+    },
+    "screencast": {
+     "entries": 30,
+     "bytes": 614155
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90527
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+screen",
+   "repeat": 10,
+   "exit": 0,
+   "testMs": 20066,
+   "zipBytes": 8072918,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 28320
+    },
+    "screencast": {
+     "entries": 136,
+     "bytes": 2919790
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5072323
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  },
+  {
+   "arm": "dom+aria+screen",
+   "repeat": 10,
+   "exit": 0,
+   "testMs": 14535,
+   "zipBytes": 8325132,
+   "parts": {
+    "src": {
+     "entries": 2,
+     "bytes": 924
+    },
+    "event logs": {
+     "entries": 7,
+     "bytes": 29541
+    },
+    "screencast": {
+     "entries": 143,
+     "bytes": 3073160
+    },
+    "screenshots": {
+     "entries": 105,
+     "bytes": 5061979
+    },
+    "aria": {
+     "entries": 105,
+     "bytes": 90675
+    },
+    "resources": {
+     "entries": 2,
+     "bytes": 967
+    }
+   }
+  }
+ ]
+}

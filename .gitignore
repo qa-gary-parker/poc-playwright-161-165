@@ -1,0 +1,7 @@
+node_modules/
+work/
+test-results/
+playwright-report/
+video/audio/
+video/media/
+video/out/

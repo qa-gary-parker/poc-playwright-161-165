@@ -1,0 +1,320 @@
+{
+ "meta": {
+  "playwright": "1.65.1",
+  "node": "v24.14.1",
+  "os": "darwin 24.6.0 arm64",
+  "cpu": "Apple M4 Max, 14 cores",
+  "loadAverage": 9.2,
+  "date": "2026-11-28",
+  "tests": 12,
+  "alwaysFail": [
+   "pay with saved card",
+   "apply gift voucher",
+   "filter by price"
+  ],
+  "fixedButStillListed": "sort by rating",
+  "workers": 1,
+  "runsPerArm": 1
+ },
+ "runs": [
+  {
+   "arm": "no quarantine",
+   "action": null,
+   "args": [],
+   "exit": 1,
+   "jsonReport": {
+    "tests": 12,
+    "expected": 9,
+    "unexpected": 3,
+    "flaky": 0,
+    "skipped": 0
+   },
+   "bodiesRun": 12,
+   "listedBodiesRun": [
+    "pay with saved card",
+    "apply gift voucher",
+    "filter by price",
+    "sort by rating"
+   ],
+   "listed": [
+    {
+     "title": "pay with saved card",
+     "outcome": "unexpected",
+     "status": "failed",
+     "annotations": []
+    },
+    {
+     "title": "apply gift voucher",
+     "outcome": "unexpected",
+     "status": "failed",
+     "annotations": []
+    },
+    {
+     "title": "filter by price",
+     "outcome": "unexpected",
+     "status": "failed",
+     "annotations": []
+    },
+    {
+     "title": "sort by rating",
+     "outcome": "expected",
+     "status": "passed",
+     "annotations": []
+    }
+   ]
+  },
+  {
+   "arm": "skip",
+   "action": "skip",
+   "args": [],
+   "exit": 0,
+   "jsonReport": {
+    "tests": 12,
+    "expected": 8,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 4
+   },
+   "bodiesRun": 8,
+   "listedBodiesRun": [],
+   "listed": [
+    {
+     "title": "pay with saved card",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "skip: quarantined"
+     ]
+    },
+    {
+     "title": "apply gift voucher",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "skip: quarantined"
+     ]
+    },
+    {
+     "title": "filter by price",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "skip: quarantined"
+     ]
+    },
+    {
+     "title": "sort by rating",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "skip: quarantined"
+     ]
+    }
+   ]
+  },
+  {
+   "arm": "fixme",
+   "action": "fixme",
+   "args": [],
+   "exit": 0,
+   "jsonReport": {
+    "tests": 12,
+    "expected": 8,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 4
+   },
+   "bodiesRun": 8,
+   "listedBodiesRun": [],
+   "listed": [
+    {
+     "title": "pay with saved card",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "fixme: quarantined"
+     ]
+    },
+    {
+     "title": "apply gift voucher",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "fixme: quarantined"
+     ]
+    },
+    {
+     "title": "filter by price",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "fixme: quarantined"
+     ]
+    },
+    {
+     "title": "sort by rating",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "fixme: quarantined"
+     ]
+    }
+   ]
+  },
+  {
+   "arm": "fail",
+   "action": "fail",
+   "args": [],
+   "exit": 1,
+   "jsonReport": {
+    "tests": 12,
+    "expected": 11,
+    "unexpected": 1,
+    "flaky": 0,
+    "skipped": 0
+   },
+   "bodiesRun": 12,
+   "listedBodiesRun": [
+    "pay with saved card",
+    "apply gift voucher",
+    "filter by price",
+    "sort by rating"
+   ],
+   "listed": [
+    {
+     "title": "pay with saved card",
+     "outcome": "expected",
+     "status": "failed",
+     "annotations": [
+      "fail: quarantined"
+     ]
+    },
+    {
+     "title": "apply gift voucher",
+     "outcome": "expected",
+     "status": "failed",
+     "annotations": [
+      "fail: quarantined"
+     ]
+    },
+    {
+     "title": "filter by price",
+     "outcome": "expected",
+     "status": "failed",
+     "annotations": [
+      "fail: quarantined"
+     ]
+    },
+    {
+     "title": "sort by rating",
+     "outcome": "unexpected",
+     "status": "passed",
+     "annotations": [
+      "fail: quarantined"
+     ]
+    }
+   ]
+  },
+  {
+   "arm": "exclude",
+   "action": "exclude",
+   "args": [],
+   "exit": 0,
+   "jsonReport": {
+    "tests": 8,
+    "expected": 8,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0
+   },
+   "bodiesRun": 8,
+   "listedBodiesRun": [],
+   "listed": [
+    {
+     "title": "pay with saved card",
+     "outcome": "not in the report"
+    },
+    {
+     "title": "apply gift voucher",
+     "outcome": "not in the report"
+    },
+    {
+     "title": "filter by price",
+     "outcome": "not in the report"
+    },
+    {
+     "title": "sort by rating",
+     "outcome": "not in the report"
+    }
+   ]
+  },
+  {
+   "arm": "skip, with --reporter=dot on the command line",
+   "action": "skip",
+   "args": [
+    "--reporter=dot"
+   ],
+   "exit": 1,
+   "jsonReport": null,
+   "bodiesRun": 12,
+   "listedBodiesRun": [
+    "pay with saved card",
+    "apply gift voucher",
+    "filter by price",
+    "sort by rating"
+   ],
+   "listed": null
+  },
+  {
+   "arm": "skip, with --add-reporter=dot on the command line",
+   "action": "skip",
+   "args": [
+    "--add-reporter=dot"
+   ],
+   "exit": 0,
+   "jsonReport": {
+    "tests": 12,
+    "expected": 8,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 4
+   },
+   "bodiesRun": 8,
+   "listedBodiesRun": [],
+   "listed": [
+    {
+     "title": "pay with saved card",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "skip: quarantined"
+     ]
+    },
+    {
+     "title": "apply gift voucher",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "skip: quarantined"
+     ]
+    },
+    {
+     "title": "filter by price",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "skip: quarantined"
+     ]
+    },
+    {
+     "title": "sort by rating",
+     "outcome": "skipped",
+     "status": "skipped",
+     "annotations": [
+      "skip: quarantined"
+     ]
+    }
+   ]
+  }
+ ]
+}

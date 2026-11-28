@@ -1,0 +1,5917 @@
+{
+ "meta": {
+  "playwright": "1.65.1",
+  "node": "v24.14.1",
+  "os": "darwin 24.6.0 arm64",
+  "cpu": "Apple M4 Max, 14 cores",
+  "loadAverage": 10.7,
+  "date": "2026-11-28",
+  "testsPerProject": 64,
+  "settingsTestsPerProject": 16,
+  "testSleepMs": 200,
+  "workers": 8,
+  "repeats": 5,
+  "order": "every mode once per repeat"
+ },
+ "summary": [
+  {
+   "mode": "none",
+   "runs": 5,
+   "tests": 64,
+   "settingsTests": 16,
+   "exitCodes": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "medianWallMs": 2999,
+   "settingsFailedRange": [
+    11,
+    12
+   ],
+   "settingsSkippedRange": [
+    0,
+    0
+   ],
+   "settingsAtOnceRange": [
+    4,
+    4
+   ]
+  },
+  {
+   "mode": "workers1",
+   "runs": 5,
+   "tests": 64,
+   "settingsTests": 16,
+   "exitCodes": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "medianWallMs": 20889,
+   "settingsFailedRange": [
+    0,
+    0
+   ],
+   "settingsSkippedRange": [
+    0,
+    0
+   ],
+   "settingsAtOnceRange": [
+    1,
+    1
+   ]
+  },
+  {
+   "mode": "serial-files",
+   "runs": 5,
+   "tests": 64,
+   "settingsTests": 16,
+   "exitCodes": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "medianWallMs": 3704,
+   "settingsFailedRange": [
+    3,
+    3
+   ],
+   "settingsSkippedRange": [
+    5,
+    7
+   ],
+   "settingsAtOnceRange": [
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "one-file",
+   "runs": 5,
+   "tests": 64,
+   "settingsTests": 16,
+   "exitCodes": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "medianWallMs": 5691,
+   "settingsFailedRange": [
+    0,
+    0
+   ],
+   "settingsSkippedRange": [
+    0,
+    0
+   ],
+   "settingsAtOnceRange": [
+    1,
+    1
+   ]
+  },
+  {
+   "mode": "lock",
+   "runs": 5,
+   "tests": 64,
+   "settingsTests": 16,
+   "exitCodes": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "medianWallMs": 5200,
+   "settingsFailedRange": [
+    0,
+    0
+   ],
+   "settingsSkippedRange": [
+    0,
+    0
+   ],
+   "settingsAtOnceRange": [
+    1,
+    1
+   ]
+  },
+  {
+   "mode": "exclusive",
+   "runs": 5,
+   "tests": 64,
+   "settingsTests": 16,
+   "exitCodes": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "medianWallMs": 6473,
+   "settingsFailedRange": [
+    0,
+    0
+   ],
+   "settingsSkippedRange": [
+    0,
+    0
+   ],
+   "settingsAtOnceRange": [
+    1,
+    1
+   ]
+  },
+  {
+   "mode": "lock-2-projects",
+   "runs": 5,
+   "tests": 128,
+   "settingsTests": 32,
+   "exitCodes": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "medianWallMs": 8488,
+   "settingsFailedRange": [
+    0,
+    0
+   ],
+   "settingsSkippedRange": [
+    0,
+    0
+   ],
+   "settingsAtOnceRange": [
+    1,
+    1
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "mode": "none",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 3221,
+   "tests": 64,
+   "expected": 52,
+   "unexpected": 12,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 12,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 4,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 4,
+     "startMs": 723,
+     "durationMs": 211
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 5,
+     "startMs": 730,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 2,
+     "startMs": 730,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 730,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 0,
+     "startMs": 1157,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 7,
+     "startMs": 1333,
+     "durationMs": 220
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 3,
+     "startMs": 1335,
+     "durationMs": 220
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 1345,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 1,
+     "startMs": 1767,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 6,
+     "startMs": 1772,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 9,
+     "startMs": 1795,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 1797,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 8,
+     "startMs": 2218,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 10,
+     "startMs": 2222,
+     "durationMs": 205
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 11,
+     "startMs": 2267,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 14,
+     "startMs": 2404,
+     "durationMs": 208
+    }
+   ]
+  },
+  {
+   "mode": "workers1",
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 22127,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 9693,
+     "durationMs": 215
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 9921,
+     "durationMs": 206
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10149,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10375,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 13278,
+     "durationMs": 214
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 13564,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 13785,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 14009,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 16901,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 17126,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 17344,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 17567,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 20522,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 20745,
+     "durationMs": 205
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 20960,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 21179,
+     "durationMs": 215
+    }
+   ]
+  },
+  {
+   "mode": "serial-files",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 3821,
+   "tests": 64,
+   "expected": 56,
+   "unexpected": 3,
+   "flaky": 0,
+   "skipped": 5,
+   "settingsTests": 16,
+   "settingsFailed": 3,
+   "settingsSkipped": 5,
+   "settingsAtOnce": 2,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 989,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 6,
+     "startMs": 1210,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1426,
+     "durationMs": 0
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1426,
+     "durationMs": 0
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1396,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1608,
+     "durationMs": 203
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1819,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "failed",
+     "worker": 7,
+     "startMs": 2031,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 4,
+     "startMs": 1814,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 2031,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 2031,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 2031,
+     "durationMs": 0
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2202,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2411,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2633,
+     "durationMs": 213
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2861,
+     "durationMs": 206
+    }
+   ]
+  },
+  {
+   "mode": "one-file",
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 5981,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1791,
+     "durationMs": 213
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2010,
+     "durationMs": 215
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2237,
+     "durationMs": 210
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2460,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2686,
+     "durationMs": 211
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2912,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3133,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3365,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3587,
+     "durationMs": 224
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3833,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4053,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4280,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4506,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4737,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4959,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 5186,
+     "durationMs": 204
+    }
+   ]
+  },
+  {
+   "mode": "lock",
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 5029,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 817,
+     "durationMs": 227
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1066,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1279,
+     "durationMs": 203
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1488,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1708,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1919,
+     "durationMs": 260
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2188,
+     "durationMs": 210
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2409,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2627,
+     "durationMs": 217
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 2858,
+     "durationMs": 216
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3089,
+     "durationMs": 217
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3324,
+     "durationMs": 214
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3560,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 3786,
+     "durationMs": 220
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4022,
+     "durationMs": 213
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 4255,
+     "durationMs": 217
+    }
+   ]
+  },
+  {
+   "mode": "exclusive",
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 6003,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1830,
+     "durationMs": 219
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2061,
+     "durationMs": 210
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2288,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2526,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2744,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2965,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3188,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3415,
+     "durationMs": 213
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3647,
+     "durationMs": 209
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 3878,
+     "durationMs": 216
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 4112,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4338,
+     "durationMs": 211
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4565,
+     "durationMs": 214
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 4801,
+     "durationMs": 214
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 5035,
+     "durationMs": 214
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 5268,
+     "durationMs": 212
+    }
+   ]
+  },
+  {
+   "mode": "lock-2-projects",
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 8685,
+   "tests": 128,
+   "expected": 128,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 32,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 740,
+     "durationMs": 221
+    },
+    {
+     "title": "account settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 4493,
+     "durationMs": 215
+    },
+    {
+     "title": "account settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 976,
+     "durationMs": 233
+    },
+    {
+     "title": "account settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 4726,
+     "durationMs": 206
+    },
+    {
+     "title": "account settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1219,
+     "durationMs": 222
+    },
+    {
+     "title": "account settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 4956,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1452,
+     "durationMs": 230
+    },
+    {
+     "title": "account settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5180,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1707,
+     "durationMs": 227
+    },
+    {
+     "title": "billing settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5408,
+     "durationMs": 212
+    },
+    {
+     "title": "billing settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1941,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5637,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 2152,
+     "durationMs": 211
+    },
+    {
+     "title": "billing settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5864,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 2369,
+     "durationMs": 214
+    },
+    {
+     "title": "billing settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 6090,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 2596,
+     "durationMs": 234
+    },
+    {
+     "title": "profile settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 6313,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 2854,
+     "durationMs": 225
+    },
+    {
+     "title": "profile settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 6533,
+     "durationMs": 227
+    },
+    {
+     "title": "profile settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 3087,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 6810,
+     "durationMs": 215
+    },
+    {
+     "title": "profile settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 3316,
+     "durationMs": 227
+    },
+    {
+     "title": "profile settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 9,
+     "startMs": 7039,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 3562,
+     "durationMs": 231
+    },
+    {
+     "title": "team settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 7269,
+     "durationMs": 221
+    },
+    {
+     "title": "team settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 3804,
+     "durationMs": 209
+    },
+    {
+     "title": "team settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 7507,
+     "durationMs": 218
+    },
+    {
+     "title": "team settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 4032,
+     "durationMs": 205
+    },
+    {
+     "title": "team settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 13,
+     "startMs": 7743,
+     "durationMs": 218
+    },
+    {
+     "title": "team settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 4269,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 14,
+     "startMs": 7978,
+     "durationMs": 212
+    }
+   ]
+  },
+  {
+   "mode": "none",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 2952,
+   "tests": 64,
+   "expected": 53,
+   "unexpected": 11,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 11,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 4,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 1,
+     "startMs": 615,
+     "durationMs": 240
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 3,
+     "startMs": 621,
+     "durationMs": 237
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 623,
+     "durationMs": 233
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "failed",
+     "worker": 6,
+     "startMs": 623,
+     "durationMs": 229
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1090,
+     "durationMs": 213
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1301,
+     "durationMs": 231
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 5,
+     "startMs": 1303,
+     "durationMs": 233
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "failed",
+     "worker": 4,
+     "startMs": 1304,
+     "durationMs": 220
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 1759,
+     "durationMs": 218
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 7,
+     "startMs": 1759,
+     "durationMs": 216
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 2,
+     "startMs": 1759,
+     "durationMs": 221
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "failed",
+     "worker": 8,
+     "startMs": 1760,
+     "durationMs": 222
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 9,
+     "startMs": 2206,
+     "durationMs": 218
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 0,
+     "startMs": 2205,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 2215,
+     "durationMs": 216
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "failed",
+     "worker": 12,
+     "startMs": 2215,
+     "durationMs": 215
+    }
+   ]
+  },
+  {
+   "mode": "workers1",
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 23596,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3264,
+     "durationMs": 470
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 7010,
+     "durationMs": 588
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 11753,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 11971,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 14924,
+     "durationMs": 211
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 15151,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 15373,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 15592,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 18464,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 18690,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 18913,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 19133,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 22079,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 22298,
+     "durationMs": 214
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 22533,
+     "durationMs": 219
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 22768,
+     "durationMs": 206
+    }
+   ]
+  },
+  {
+   "mode": "serial-files",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 3799,
+   "tests": 64,
+   "expected": 55,
+   "unexpected": 3,
+   "flaky": 0,
+   "skipped": 6,
+   "settingsTests": 16,
+   "settingsFailed": 3,
+   "settingsSkipped": 6,
+   "settingsAtOnce": 2,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 862,
+     "durationMs": 219
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 0,
+     "startMs": 1093,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1318,
+     "durationMs": 0
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1318,
+     "durationMs": 0
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 1264,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 5,
+     "startMs": 1476,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1689,
+     "durationMs": 0
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1689,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 1671,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 1,
+     "startMs": 1882,
+     "durationMs": 229
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 2134,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 2134,
+     "durationMs": 0
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 2034,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 2247,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 2465,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 2686,
+     "durationMs": 206
+    }
+   ]
+  },
+  {
+   "mode": "one-file",
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 5691,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1564,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1779,
+     "durationMs": 224
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2013,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2232,
+     "durationMs": 210
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2459,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2677,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2899,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3128,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3362,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3580,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3799,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 4016,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 4238,
+     "durationMs": 205
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 4464,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 4686,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 4911,
+     "durationMs": 209
+    }
+   ]
+  },
+  {
+   "mode": "lock",
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 5130,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 889,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1108,
+     "durationMs": 205
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1321,
+     "durationMs": 215
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1542,
+     "durationMs": 228
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1805,
+     "durationMs": 214
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2027,
+     "durationMs": 225
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2259,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2479,
+     "durationMs": 210
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2706,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 2929,
+     "durationMs": 217
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3163,
+     "durationMs": 216
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3397,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3629,
+     "durationMs": 216
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 3863,
+     "durationMs": 235
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4113,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 4349,
+     "durationMs": 236
+    }
+   ]
+  },
+  {
+   "mode": "exclusive",
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 6913,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2257,
+     "durationMs": 267
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2539,
+     "durationMs": 281
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2872,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3099,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3337,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3559,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3785,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 4005,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 4253,
+     "durationMs": 210
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 4496,
+     "durationMs": 215
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 4731,
+     "durationMs": 220
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4969,
+     "durationMs": 231
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 5222,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 5454,
+     "durationMs": 216
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 5690,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 5927,
+     "durationMs": 215
+    }
+   ]
+  },
+  {
+   "mode": "lock-2-projects",
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 8487,
+   "tests": 128,
+   "expected": 128,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 32,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 693,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 4314,
+     "durationMs": 221
+    },
+    {
+     "title": "account settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 908,
+     "durationMs": 206
+    },
+    {
+     "title": "account settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 4551,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 1120,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 4780,
+     "durationMs": 205
+    },
+    {
+     "title": "account settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 1333,
+     "durationMs": 220
+    },
+    {
+     "title": "account settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 5013,
+     "durationMs": 218
+    },
+    {
+     "title": "billing settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 1574,
+     "durationMs": 216
+    },
+    {
+     "title": "billing settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 5252,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 1805,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 5468,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 2022,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 5685,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 2235,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 5907,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 2445,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 6127,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 2680,
+     "durationMs": 215
+    },
+    {
+     "title": "profile settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 6365,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 2918,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 6580,
+     "durationMs": 224
+    },
+    {
+     "title": "profile settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 3154,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 6825,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 3405,
+     "durationMs": 213
+    },
+    {
+     "title": "team settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 13,
+     "startMs": 7058,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 3639,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 7296,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 3866,
+     "durationMs": 204
+    },
+    {
+     "title": "team settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 14,
+     "startMs": 7533,
+     "durationMs": 218
+    },
+    {
+     "title": "team settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 4093,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 9,
+     "startMs": 7768,
+     "durationMs": 214
+    }
+   ]
+  },
+  {
+   "mode": "none",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 2999,
+   "tests": 64,
+   "expected": 52,
+   "unexpected": 12,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 12,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 4,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 3,
+     "startMs": 597,
+     "durationMs": 213
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 4,
+     "startMs": 599,
+     "durationMs": 214
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 5,
+     "startMs": 600,
+     "durationMs": 213
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 605,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 7,
+     "startMs": 1049,
+     "durationMs": 211
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 6,
+     "startMs": 1208,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 0,
+     "startMs": 1211,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 1223,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 2,
+     "startMs": 1645,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 1,
+     "startMs": 1645,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 11,
+     "startMs": 1688,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 9,
+     "startMs": 1693,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 8,
+     "startMs": 2115,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 10,
+     "startMs": 2118,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 9,
+     "startMs": 2118,
+     "durationMs": 205
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 2272,
+     "durationMs": 221
+    }
+   ]
+  },
+  {
+   "mode": "workers1",
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 18854,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3029,
+     "durationMs": 215
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3258,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3480,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3703,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 6578,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 6801,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 7020,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 7244,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10134,
+     "durationMs": 210
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10360,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10584,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10808,
+     "durationMs": 209
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 13670,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 13889,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 14107,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 14324,
+     "durationMs": 208
+    }
+   ]
+  },
+  {
+   "mode": "serial-files",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 3294,
+   "tests": 64,
+   "expected": 54,
+   "unexpected": 3,
+   "flaky": 0,
+   "skipped": 7,
+   "settingsTests": 16,
+   "settingsFailed": 3,
+   "settingsSkipped": 7,
+   "settingsAtOnce": 2,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 836,
+     "durationMs": 206
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 1,
+     "startMs": 1048,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1264,
+     "durationMs": 0
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1264,
+     "durationMs": 0
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1237,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 4,
+     "startMs": 1448,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1664,
+     "durationMs": 0
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1664,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1642,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1853,
+     "durationMs": 203
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2060,
+     "durationMs": 213
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2279,
+     "durationMs": 213
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 2,
+     "startMs": 2052,
+     "durationMs": 220
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 2296,
+     "durationMs": 0
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 2301,
+     "durationMs": 0
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 2301,
+     "durationMs": 0
+    }
+   ]
+  },
+  {
+   "mode": "one-file",
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 5604,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1515,
+     "durationMs": 222
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1743,
+     "durationMs": 232
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 1982,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2206,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2430,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2652,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 2883,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3102,
+     "durationMs": 209
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3327,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3547,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3771,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3993,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4217,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4449,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4679,
+     "durationMs": 209
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4903,
+     "durationMs": 207
+    }
+   ]
+  },
+  {
+   "mode": "lock",
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 5423,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1006,
+     "durationMs": 210
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1223,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1440,
+     "durationMs": 214
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1668,
+     "durationMs": 220
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1904,
+     "durationMs": 220
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 2132,
+     "durationMs": 219
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2361,
+     "durationMs": 213
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2590,
+     "durationMs": 209
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2811,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 3032,
+     "durationMs": 220
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3284,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3519,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3739,
+     "durationMs": 223
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 3983,
+     "durationMs": 220
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4216,
+     "durationMs": 219
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 4455,
+     "durationMs": 214
+    }
+   ]
+  },
+  {
+   "mode": "exclusive",
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 6473,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1902,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2126,
+     "durationMs": 214
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2361,
+     "durationMs": 206
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2583,
+     "durationMs": 216
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2841,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3063,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3284,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3508,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3734,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 3963,
+     "durationMs": 213
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 4198,
+     "durationMs": 220
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4437,
+     "durationMs": 216
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4671,
+     "durationMs": 210
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 4901,
+     "durationMs": 229
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 5195,
+     "durationMs": 214
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 5424,
+     "durationMs": 214
+    }
+   ]
+  },
+  {
+   "mode": "lock-2-projects",
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 8488,
+   "tests": 128,
+   "expected": 128,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 32,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 701,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 4340,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 915,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 4566,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 1141,
+     "durationMs": 205
+    },
+    {
+     "title": "account settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 4791,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 1361,
+     "durationMs": 218
+    },
+    {
+     "title": "account settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 5024,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 1593,
+     "durationMs": 217
+    },
+    {
+     "title": "billing settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 5246,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 1825,
+     "durationMs": 226
+    },
+    {
+     "title": "billing settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 5469,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2064,
+     "durationMs": 203
+    },
+    {
+     "title": "billing settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 5694,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2272,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 5917,
+     "durationMs": 210
+    },
+    {
+     "title": "profile settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2489,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 6146,
+     "durationMs": 210
+    },
+    {
+     "title": "profile settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2702,
+     "durationMs": 226
+    },
+    {
+     "title": "profile settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 6382,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2935,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 6612,
+     "durationMs": 218
+    },
+    {
+     "title": "profile settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 3172,
+     "durationMs": 221
+    },
+    {
+     "title": "profile settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 6851,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 3420,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 14,
+     "startMs": 7083,
+     "durationMs": 216
+    },
+    {
+     "title": "team settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 3654,
+     "durationMs": 210
+    },
+    {
+     "title": "team settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 7314,
+     "durationMs": 218
+    },
+    {
+     "title": "team settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 3895,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 13,
+     "startMs": 7547,
+     "durationMs": 211
+    },
+    {
+     "title": "team settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4118,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 9,
+     "startMs": 7771,
+     "durationMs": 214
+    }
+   ]
+  },
+  {
+   "mode": "none",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 3091,
+   "tests": 64,
+   "expected": 52,
+   "unexpected": 12,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 12,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 4,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 6,
+     "startMs": 724,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 2,
+     "startMs": 725,
+     "durationMs": 211
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 4,
+     "startMs": 731,
+     "durationMs": 219
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 733,
+     "durationMs": 216
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 7,
+     "startMs": 1169,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 0,
+     "startMs": 1340,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 1,
+     "startMs": 1343,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1357,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 5,
+     "startMs": 1778,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 3,
+     "startMs": 1781,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 9,
+     "startMs": 1808,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 1808,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 8,
+     "startMs": 2232,
+     "durationMs": 204
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 10,
+     "startMs": 2234,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 11,
+     "startMs": 2243,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 13,
+     "startMs": 2401,
+     "durationMs": 211
+    }
+   ]
+  },
+  {
+   "mode": "workers1",
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 17946,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3004,
+     "durationMs": 217
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3238,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3464,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3693,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 6599,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 6823,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 7049,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 7267,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10180,
+     "durationMs": 209
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10406,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10624,
+     "durationMs": 204
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10839,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 16503,
+     "durationMs": 209
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 16737,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 16961,
+     "durationMs": 212
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 17199,
+     "durationMs": 207
+    }
+   ]
+  },
+  {
+   "mode": "serial-files",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 3674,
+   "tests": 64,
+   "expected": 56,
+   "unexpected": 3,
+   "flaky": 0,
+   "skipped": 5,
+   "settingsTests": 16,
+   "settingsFailed": 3,
+   "settingsSkipped": 5,
+   "settingsAtOnce": 2,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 804,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 6,
+     "startMs": 1018,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1239,
+     "durationMs": 0
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1239,
+     "durationMs": 0
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1214,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1426,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 1635,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "failed",
+     "worker": 7,
+     "startMs": 1845,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 5,
+     "startMs": 1628,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1842,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1843,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1843,
+     "durationMs": 0
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2041,
+     "durationMs": 211
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2257,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2476,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2700,
+     "durationMs": 210
+    }
+   ]
+  },
+  {
+   "mode": "one-file",
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 5739,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 1636,
+     "durationMs": 215
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 1858,
+     "durationMs": 227
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2094,
+     "durationMs": 210
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2315,
+     "durationMs": 212
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2545,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2770,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2994,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 3222,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 3442,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 3664,
+     "durationMs": 210
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 3893,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4126,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4359,
+     "durationMs": 205
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4590,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4811,
+     "durationMs": 206
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 5031,
+     "durationMs": 208
+    }
+   ]
+  },
+  {
+   "mode": "lock",
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 5616,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 980,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1199,
+     "durationMs": 228
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1437,
+     "durationMs": 203
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1648,
+     "durationMs": 211
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1868,
+     "durationMs": 215
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2096,
+     "durationMs": 222
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2336,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2547,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2786,
+     "durationMs": 217
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 3099,
+     "durationMs": 221
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3352,
+     "durationMs": 237
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3611,
+     "durationMs": 226
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3861,
+     "durationMs": 225
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 4111,
+     "durationMs": 219
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4357,
+     "durationMs": 226
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 4609,
+     "durationMs": 232
+    }
+   ]
+  },
+  {
+   "mode": "exclusive",
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 6192,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1863,
+     "durationMs": 213
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2093,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2321,
+     "durationMs": 206
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2541,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2777,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2994,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3219,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3441,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3667,
+     "durationMs": 210
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 3904,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 4129,
+     "durationMs": 243
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4389,
+     "durationMs": 218
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 4620,
+     "durationMs": 222
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 4865,
+     "durationMs": 211
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 5092,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 5322,
+     "durationMs": 216
+    }
+   ]
+  },
+  {
+   "mode": "lock-2-projects",
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 8453,
+   "tests": 128,
+   "expected": 128,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 32,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 693,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 4325,
+     "durationMs": 213
+    },
+    {
+     "title": "account settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 910,
+     "durationMs": 205
+    },
+    {
+     "title": "account settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 4554,
+     "durationMs": 213
+    },
+    {
+     "title": "account settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 1121,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 4780,
+     "durationMs": 210
+    },
+    {
+     "title": "account settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 1342,
+     "durationMs": 219
+    },
+    {
+     "title": "account settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5006,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 1592,
+     "durationMs": 219
+    },
+    {
+     "title": "billing settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5221,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 1836,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5456,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 2048,
+     "durationMs": 210
+    },
+    {
+     "title": "billing settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5679,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 2263,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 5904,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 2477,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 6126,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 2697,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 6348,
+     "durationMs": 209
+    },
+    {
+     "title": "profile settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 2921,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 6576,
+     "durationMs": 215
+    },
+    {
+     "title": "profile settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3154,
+     "durationMs": 216
+    },
+    {
+     "title": "profile settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 13,
+     "startMs": 6810,
+     "durationMs": 213
+    },
+    {
+     "title": "team settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3405,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 14,
+     "startMs": 7040,
+     "durationMs": 219
+    },
+    {
+     "title": "team settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3641,
+     "durationMs": 210
+    },
+    {
+     "title": "team settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 7277,
+     "durationMs": 216
+    },
+    {
+     "title": "team settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3869,
+     "durationMs": 209
+    },
+    {
+     "title": "team settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 9,
+     "startMs": 7510,
+     "durationMs": 214
+    },
+    {
+     "title": "team settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 4106,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 7741,
+     "durationMs": 218
+    }
+   ]
+  },
+  {
+   "mode": "none",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 2987,
+   "tests": 64,
+   "expected": 53,
+   "unexpected": 11,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 11,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 4,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 4,
+     "startMs": 640,
+     "durationMs": 220
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 7,
+     "startMs": 641,
+     "durationMs": 221
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 1,
+     "startMs": 642,
+     "durationMs": 221
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 644,
+     "durationMs": 218
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1088,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 6,
+     "startMs": 1301,
+     "durationMs": 235
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 5,
+     "startMs": 1300,
+     "durationMs": 237
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1302,
+     "durationMs": 233
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 1795,
+     "durationMs": 219
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 0,
+     "startMs": 1766,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 8,
+     "startMs": 1767,
+     "durationMs": 211
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "failed",
+     "worker": 2,
+     "startMs": 1767,
+     "durationMs": 209
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 3,
+     "startMs": 2189,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 9,
+     "startMs": 2192,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "failed",
+     "worker": 11,
+     "startMs": 2236,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 2241,
+     "durationMs": 203
+    }
+   ]
+  },
+  {
+   "mode": "workers1",
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 20889,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3012,
+     "durationMs": 212
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3240,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3468,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3695,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 6604,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 6823,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 7045,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 7265,
+     "durationMs": 205
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10128,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10345,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10560,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 10778,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 19478,
+     "durationMs": 209
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 19706,
+     "durationMs": 211
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 19934,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 20155,
+     "durationMs": 208
+    }
+   ]
+  },
+  {
+   "mode": "serial-files",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 3704,
+   "tests": 64,
+   "expected": 56,
+   "unexpected": 3,
+   "flaky": 0,
+   "skipped": 5,
+   "settingsTests": 16,
+   "settingsFailed": 3,
+   "settingsSkipped": 5,
+   "settingsAtOnce": 2,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 796,
+     "durationMs": 214
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "failed",
+     "worker": 2,
+     "startMs": 1017,
+     "durationMs": 209
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1282,
+     "durationMs": 0
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1282,
+     "durationMs": 0
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1224,
+     "durationMs": 210
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1444,
+     "durationMs": 203
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 1654,
+     "durationMs": 203
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "failed",
+     "worker": 0,
+     "startMs": 1864,
+     "durationMs": 227
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "failed",
+     "worker": 1,
+     "startMs": 1654,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1881,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1881,
+     "durationMs": 0
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "skipped",
+     "worker": -1,
+     "startMs": 1881,
+     "durationMs": 0
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2071,
+     "durationMs": 220
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2295,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2515,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 2740,
+     "durationMs": 207
+    }
+   ]
+  },
+  {
+   "mode": "one-file",
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 5644,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1462,
+     "durationMs": 254
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1723,
+     "durationMs": 227
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1962,
+     "durationMs": 208
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2183,
+     "durationMs": 209
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2408,
+     "durationMs": 205
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2625,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2845,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3076,
+     "durationMs": 229
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3362,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3584,
+     "durationMs": 208
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3806,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4028,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4252,
+     "durationMs": 207
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4482,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4712,
+     "durationMs": 208
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4935,
+     "durationMs": 206
+    }
+   ]
+  },
+  {
+   "mode": "lock",
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 5200,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 804,
+     "durationMs": 213
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 1030,
+     "durationMs": 236
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 1289,
+     "durationMs": 220
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 1526,
+     "durationMs": 225
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 1771,
+     "durationMs": 221
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 2008,
+     "durationMs": 232
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2253,
+     "durationMs": 213
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2480,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2701,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 2928,
+     "durationMs": 222
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 3169,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3388,
+     "durationMs": 225
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 3633,
+     "durationMs": 218
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 3869,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 4104,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 4337,
+     "durationMs": 219
+    }
+   ]
+  },
+  {
+   "mode": "exclusive",
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 6685,
+   "tests": 64,
+   "expected": 64,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 16,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2178,
+     "durationMs": 259
+    },
+    {
+     "title": "account settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2448,
+     "durationMs": 213
+    },
+    {
+     "title": "account settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2674,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 2894,
+     "durationMs": 211
+    },
+    {
+     "title": "billing settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3148,
+     "durationMs": 206
+    },
+    {
+     "title": "billing settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3366,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3593,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 3818,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 0,
+     "startMs": 4042,
+     "durationMs": 207
+    },
+    {
+     "title": "profile settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 1,
+     "startMs": 4272,
+     "durationMs": 227
+    },
+    {
+     "title": "profile settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 2,
+     "startMs": 4529,
+     "durationMs": 215
+    },
+    {
+     "title": "profile settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4777,
+     "durationMs": 221
+    },
+    {
+     "title": "team settings 1",
+     "project": "",
+     "status": "passed",
+     "worker": 4,
+     "startMs": 5029,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 2",
+     "project": "",
+     "status": "passed",
+     "worker": 5,
+     "startMs": 5261,
+     "durationMs": 217
+    },
+    {
+     "title": "team settings 3",
+     "project": "",
+     "status": "passed",
+     "worker": 6,
+     "startMs": 5502,
+     "durationMs": 220
+    },
+    {
+     "title": "team settings 4",
+     "project": "",
+     "status": "passed",
+     "worker": 7,
+     "startMs": 5740,
+     "durationMs": 217
+    }
+   ]
+  },
+  {
+   "mode": "lock-2-projects",
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 8551,
+   "tests": 128,
+   "expected": 128,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "settingsTests": 32,
+   "settingsFailed": 0,
+   "settingsSkipped": 0,
+   "settingsAtOnce": 1,
+   "settingsAttempts": [
+    {
+     "title": "account settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 723,
+     "durationMs": 207
+    },
+    {
+     "title": "account settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 4364,
+     "durationMs": 217
+    },
+    {
+     "title": "account settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 938,
+     "durationMs": 204
+    },
+    {
+     "title": "account settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 4600,
+     "durationMs": 210
+    },
+    {
+     "title": "account settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1149,
+     "durationMs": 204
+    },
+    {
+     "title": "account settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 4827,
+     "durationMs": 217
+    },
+    {
+     "title": "account settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1359,
+     "durationMs": 214
+    },
+    {
+     "title": "account settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 5059,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1587,
+     "durationMs": 225
+    },
+    {
+     "title": "billing settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 5285,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 1829,
+     "durationMs": 204
+    },
+    {
+     "title": "billing settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 5513,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2042,
+     "durationMs": 208
+    },
+    {
+     "title": "billing settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 5735,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2255,
+     "durationMs": 207
+    },
+    {
+     "title": "billing settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 5957,
+     "durationMs": 209
+    },
+    {
+     "title": "profile settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2481,
+     "durationMs": 217
+    },
+    {
+     "title": "profile settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 6189,
+     "durationMs": 206
+    },
+    {
+     "title": "profile settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2736,
+     "durationMs": 212
+    },
+    {
+     "title": "profile settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 11,
+     "startMs": 6417,
+     "durationMs": 212
+    },
+    {
+     "title": "profile settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 2956,
+     "durationMs": 221
+    },
+    {
+     "title": "profile settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 9,
+     "startMs": 6646,
+     "durationMs": 218
+    },
+    {
+     "title": "profile settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3185,
+     "durationMs": 215
+    },
+    {
+     "title": "profile settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 8,
+     "startMs": 6881,
+     "durationMs": 216
+    },
+    {
+     "title": "team settings 1",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3425,
+     "durationMs": 211
+    },
+    {
+     "title": "team settings 1",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 12,
+     "startMs": 7112,
+     "durationMs": 216
+    },
+    {
+     "title": "team settings 2",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3668,
+     "durationMs": 219
+    },
+    {
+     "title": "team settings 2",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 14,
+     "startMs": 7349,
+     "durationMs": 213
+    },
+    {
+     "title": "team settings 3",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 3908,
+     "durationMs": 211
+    },
+    {
+     "title": "team settings 3",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 10,
+     "startMs": 7577,
+     "durationMs": 215
+    },
+    {
+     "title": "team settings 4",
+     "project": "desktop",
+     "status": "passed",
+     "worker": 3,
+     "startMs": 4144,
+     "durationMs": 204
+    },
+    {
+     "title": "team settings 4",
+     "project": "mobile",
+     "status": "passed",
+     "worker": 13,
+     "startMs": 7808,
+     "durationMs": 217
+    }
+   ]
+  }
+ ]
+}

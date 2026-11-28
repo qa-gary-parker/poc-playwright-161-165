@@ -1,0 +1,6 @@
+[
+  "checkout.spec.ts › pay with saved card",
+  "checkout.spec.ts › apply gift voucher",
+  "search.spec.ts › filter by price",
+  "search.spec.ts › sort by rating"
+]

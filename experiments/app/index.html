@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Task board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Task board</h1>
+  <p id="summary" role="status">0 open, 0 done</p>
+</header>
+<main>
+  <form id="new-task" aria-label="New task">
+    <label>Title <input id="title" name="title" required></label>
+    <label>Owner
+      <select id="owner" name="owner">
+        <option>Ada</option><option>Grace</option><option>Linus</option><option>Margaret</option>
+      </select>
+    </label>
+    <button type="submit">Add task</button>
+  </form>
+  <nav aria-label="Filter">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="open" aria-pressed="false">Open</button>
+    <button type="button" data-filter="done" aria-pressed="false">Done</button>
+  </nav>
+  <ul id="tasks" aria-label="Tasks"></ul>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

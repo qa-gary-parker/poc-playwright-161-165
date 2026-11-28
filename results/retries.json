@@ -1,0 +1,2789 @@
+{
+ "meta": {
+  "playwright": "1.65.1",
+  "node": "v24.14.1",
+  "os": "darwin 24.6.0 arm64",
+  "cpu": "Apple M4 Max, 14 cores",
+  "loadAverage": 3.7,
+  "date": "2026-11-28",
+  "tests": 96,
+  "testSleepMs": 200,
+  "workers": 8,
+  "retries": 2,
+  "repeats": 5,
+  "order": "every arm once per repeat",
+  "loadSensitiveRule": "fails when 4 or more other tests are in flight"
+ },
+ "summary": {
+  "load": [
+   {
+    "strategy": "immediate",
+    "runs": 5,
+    "exitCodes": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "medianWallMs": 5165,
+    "sensitiveTests": 40,
+    "failed": 30,
+    "flaky": 10,
+    "retryAttempts": 76,
+    "retryAttemptsPassed": 10,
+    "retryAttemptsWithNoOtherTestRunning": 0,
+    "workersUsedForRetries": [
+     16,
+     15,
+     15,
+     15,
+     15
+    ]
+   },
+   {
+    "strategy": "isolated",
+    "runs": 5,
+    "exitCodes": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "medianWallMs": 5689,
+    "sensitiveTests": 40,
+    "failed": 0,
+    "flaky": 40,
+    "retryAttempts": 40,
+    "retryAttemptsPassed": 40,
+    "retryAttemptsWithNoOtherTestRunning": 40,
+    "workersUsedForRetries": [
+     7,
+     7,
+     7,
+     7,
+     7
+    ]
+   }
+  ],
+  "broken": [
+   {
+    "broken": 0,
+    "immediateMedianWallMs": 4058,
+    "isolatedMedianWallMs": 4145,
+    "ratio": 1.02
+   },
+   {
+    "broken": 8,
+    "immediateMedianWallMs": 5526,
+    "isolatedMedianWallMs": 10294,
+    "ratio": 1.86
+   },
+   {
+    "broken": 24,
+    "immediateMedianWallMs": 7606,
+    "isolatedMedianWallMs": 28584,
+    "ratio": 3.76
+   },
+   {
+    "broken": 96,
+    "immediateMedianWallMs": 21432,
+    "isolatedMedianWallMs": 103978,
+    "ratio": 4.85
+   }
+  ]
+ },
+ "load": [
+  {
+   "strategy": "immediate",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 5165,
+   "expected": 88,
+   "unexpected": 6,
+   "flaky": 2,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 441,
+       "durationMs": 247,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 8,
+       "startMs": 901,
+       "durationMs": 231,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 10,
+       "startMs": 1445,
+       "durationMs": 233,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 874,
+       "durationMs": 222,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 1402,
+       "durationMs": 232,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 12,
+       "startMs": 1838,
+       "durationMs": 233,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 3,
+       "startMs": 1348,
+       "durationMs": 222,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 11,
+       "startMs": 1768,
+       "durationMs": 228,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 15,
+       "startMs": 2229,
+       "durationMs": 229,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 0,
+       "startMs": 1772,
+       "durationMs": 223,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 14,
+       "startMs": 2216,
+       "durationMs": 230,
+       "othersRunning": 11
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 18,
+       "startMs": 2671,
+       "durationMs": 232,
+       "othersRunning": 13
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 4,
+       "startMs": 2194,
+       "durationMs": 218,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 17,
+       "startMs": 2619,
+       "durationMs": 229,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 20,
+       "startMs": 3061,
+       "durationMs": 228,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 13,
+       "startMs": 2739,
+       "durationMs": 220,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 22,
+       "startMs": 3159,
+       "durationMs": 236,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 25,
+       "startMs": 3642,
+       "durationMs": 228,
+       "othersRunning": 13
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 16,
+       "startMs": 3171,
+       "durationMs": 219,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 24,
+       "startMs": 3637,
+       "durationMs": 227,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "passed",
+       "worker": 26,
+       "startMs": 4074,
+       "durationMs": 234,
+       "othersRunning": 3
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 1,
+       "startMs": 3661,
+       "durationMs": 217,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 7,
+       "startMs": 3886,
+       "durationMs": 220,
+       "othersRunning": 5
+      },
+      {
+       "retry": 2,
+       "status": "passed",
+       "worker": 27,
+       "startMs": 4282,
+       "durationMs": 237,
+       "othersRunning": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "isolated",
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 5689,
+   "expected": 88,
+   "unexpected": 0,
+   "flaky": 8,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 335,
+       "durationMs": 240,
+       "othersRunning": 7
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 1,
+       "startMs": 3139,
+       "durationMs": 232,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 0,
+       "startMs": 793,
+       "durationMs": 226,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 1,
+       "startMs": 3386,
+       "durationMs": 230,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 6,
+       "startMs": 1021,
+       "durationMs": 220,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 11,
+       "startMs": 3636,
+       "durationMs": 228,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 1444,
+       "durationMs": 222,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 14,
+       "startMs": 3885,
+       "durationMs": 236,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 7,
+       "startMs": 1840,
+       "durationMs": 220,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 4,
+       "startMs": 4141,
+       "durationMs": 236,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 2080,
+       "durationMs": 224,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 8,
+       "startMs": 4394,
+       "durationMs": 234,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 3,
+       "startMs": 2483,
+       "durationMs": 222,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 10,
+       "startMs": 4643,
+       "durationMs": 231,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 13,
+       "startMs": 2734,
+       "durationMs": 226,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 12,
+       "startMs": 4892,
+       "durationMs": 235,
+       "othersRunning": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "immediate",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 4724,
+   "expected": 88,
+   "unexpected": 6,
+   "flaky": 2,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 450,
+       "durationMs": 253,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 8,
+       "startMs": 924,
+       "durationMs": 228,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 10,
+       "startMs": 1356,
+       "durationMs": 230,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 4,
+       "startMs": 910,
+       "durationMs": 223,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 1325,
+       "durationMs": 232,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 12,
+       "startMs": 1783,
+       "durationMs": 227,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 6,
+       "startMs": 1330,
+       "durationMs": 226,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 11,
+       "startMs": 1777,
+       "durationMs": 231,
+       "othersRunning": 11
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 15,
+       "startMs": 2207,
+       "durationMs": 232,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 3,
+       "startMs": 1750,
+       "durationMs": 221,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 14,
+       "startMs": 2166,
+       "durationMs": 233,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 18,
+       "startMs": 2608,
+       "durationMs": 234,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 2172,
+       "durationMs": 222,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 17,
+       "startMs": 2587,
+       "durationMs": 250,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 20,
+       "startMs": 3047,
+       "durationMs": 233,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 13,
+       "startMs": 2656,
+       "durationMs": 222,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 21,
+       "startMs": 3078,
+       "durationMs": 230,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 24,
+       "startMs": 3519,
+       "durationMs": 231,
+       "othersRunning": 13
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 19,
+       "startMs": 3117,
+       "durationMs": 222,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 25,
+       "startMs": 3534,
+       "durationMs": 232,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "passed",
+       "worker": 27,
+       "startMs": 3976,
+       "durationMs": 235,
+       "othersRunning": 2
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 7,
+       "startMs": 3610,
+       "durationMs": 221,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 28,
+       "startMs": 4022,
+       "durationMs": 229,
+       "othersRunning": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "isolated",
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 5573,
+   "expected": 88,
+   "unexpected": 0,
+   "flaky": 8,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 316,
+       "durationMs": 239,
+       "othersRunning": 7
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 0,
+       "startMs": 3113,
+       "durationMs": 235,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 4,
+       "startMs": 770,
+       "durationMs": 227,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 0,
+       "startMs": 3362,
+       "durationMs": 231,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 1194,
+       "durationMs": 232,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 1,
+       "startMs": 3611,
+       "durationMs": 235,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 1402,
+       "durationMs": 223,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 14,
+       "startMs": 3867,
+       "durationMs": 230,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 6,
+       "startMs": 1810,
+       "durationMs": 223,
+       "othersRunning": 17
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 10,
+       "startMs": 4114,
+       "durationMs": 240,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 11,
+       "startMs": 2046,
+       "durationMs": 225,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 8,
+       "startMs": 4369,
+       "durationMs": 224,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 3,
+       "startMs": 2444,
+       "durationMs": 227,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 12,
+       "startMs": 4604,
+       "durationMs": 232,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 13,
+       "startMs": 2706,
+       "durationMs": 221,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 7,
+       "startMs": 4851,
+       "durationMs": 232,
+       "othersRunning": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "immediate",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 5033,
+   "expected": 88,
+   "unexpected": 6,
+   "flaky": 2,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 409,
+       "durationMs": 238,
+       "othersRunning": 7
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 8,
+       "startMs": 859,
+       "durationMs": 230,
+       "othersRunning": 15
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 10,
+       "startMs": 1314,
+       "durationMs": 227,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 1,
+       "startMs": 871,
+       "durationMs": 224,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 1307,
+       "durationMs": 232,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 12,
+       "startMs": 1742,
+       "durationMs": 230,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 0,
+       "startMs": 1288,
+       "durationMs": 219,
+       "othersRunning": 10
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 11,
+       "startMs": 1709,
+       "durationMs": 234,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 15,
+       "startMs": 2150,
+       "durationMs": 255,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 7,
+       "startMs": 1712,
+       "durationMs": 222,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 14,
+       "startMs": 2129,
+       "durationMs": 248,
+       "othersRunning": 11
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 18,
+       "startMs": 2607,
+       "durationMs": 228,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 4,
+       "startMs": 2133,
+       "durationMs": 228,
+       "othersRunning": 8
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 17,
+       "startMs": 2563,
+       "durationMs": 225,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 20,
+       "startMs": 3205,
+       "durationMs": 229,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 13,
+       "startMs": 2598,
+       "durationMs": 216,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 21,
+       "startMs": 3234,
+       "durationMs": 231,
+       "othersRunning": 11
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 25,
+       "startMs": 3916,
+       "durationMs": 230,
+       "othersRunning": 10
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 19,
+       "startMs": 3150,
+       "durationMs": 220,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 23,
+       "startMs": 3825,
+       "durationMs": 248,
+       "othersRunning": 9
+      },
+      {
+       "retry": 2,
+       "status": "passed",
+       "worker": 27,
+       "startMs": 4318,
+       "durationMs": 226,
+       "othersRunning": 2
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 3786,
+       "durationMs": 219,
+       "othersRunning": 9
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 26,
+       "startMs": 4216,
+       "durationMs": 227,
+       "othersRunning": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "isolated",
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 10149,
+   "expected": 88,
+   "unexpected": 0,
+   "flaky": 8,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 629,
+       "durationMs": 237,
+       "othersRunning": 10
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 12,
+       "startMs": 3528,
+       "durationMs": 236,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 3,
+       "startMs": 1066,
+       "durationMs": 254,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 12,
+       "startMs": 3784,
+       "durationMs": 226,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 4,
+       "startMs": 1357,
+       "durationMs": 220,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 14,
+       "startMs": 4021,
+       "durationMs": 241,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 1762,
+       "durationMs": 223,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 11,
+       "startMs": 4283,
+       "durationMs": 227,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 0,
+       "startMs": 2146,
+       "durationMs": 221,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 13,
+       "startMs": 4524,
+       "durationMs": 234,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 10,
+       "startMs": 2447,
+       "durationMs": 220,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 8,
+       "startMs": 4774,
+       "durationMs": 235,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 1,
+       "startMs": 2805,
+       "durationMs": 230,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 6,
+       "startMs": 5022,
+       "durationMs": 231,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 3191,
+       "durationMs": 229,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 7,
+       "startMs": 5269,
+       "durationMs": 233,
+       "othersRunning": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "immediate",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 5336,
+   "expected": 88,
+   "unexpected": 6,
+   "flaky": 2,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 567,
+       "durationMs": 243,
+       "othersRunning": 8
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 8,
+       "startMs": 1085,
+       "durationMs": 228,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 10,
+       "startMs": 1577,
+       "durationMs": 230,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 1,
+       "startMs": 1043,
+       "durationMs": 226,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 1516,
+       "durationMs": 247,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 12,
+       "startMs": 1989,
+       "durationMs": 231,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 0,
+       "startMs": 1461,
+       "durationMs": 254,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 11,
+       "startMs": 1919,
+       "durationMs": 227,
+       "othersRunning": 11
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 15,
+       "startMs": 2403,
+       "durationMs": 234,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 4,
+       "startMs": 1884,
+       "durationMs": 221,
+       "othersRunning": 10
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 14,
+       "startMs": 2323,
+       "durationMs": 232,
+       "othersRunning": 11
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 18,
+       "startMs": 2767,
+       "durationMs": 233,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 2326,
+       "durationMs": 221,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 17,
+       "startMs": 2743,
+       "durationMs": 230,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 20,
+       "startMs": 3203,
+       "durationMs": 230,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 3,
+       "startMs": 2887,
+       "durationMs": 221,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 22,
+       "startMs": 3323,
+       "durationMs": 241,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 24,
+       "startMs": 3820,
+       "durationMs": 230,
+       "othersRunning": 11
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 16,
+       "startMs": 3357,
+       "durationMs": 221,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 25,
+       "startMs": 3819,
+       "durationMs": 257,
+       "othersRunning": 11
+      },
+      {
+       "retry": 2,
+       "status": "passed",
+       "worker": 27,
+       "startMs": 4281,
+       "durationMs": 231,
+       "othersRunning": 1
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 13,
+       "startMs": 3789,
+       "durationMs": 219,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 26,
+       "startMs": 4196,
+       "durationMs": 235,
+       "othersRunning": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "isolated",
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 6281,
+   "expected": 88,
+   "unexpected": 0,
+   "flaky": 8,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 863,
+       "durationMs": 237,
+       "othersRunning": 7
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 13,
+       "startMs": 3753,
+       "durationMs": 246,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 7,
+       "startMs": 1332,
+       "durationMs": 224,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 13,
+       "startMs": 4016,
+       "durationMs": 231,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 8,
+       "startMs": 1590,
+       "durationMs": 217,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 11,
+       "startMs": 4275,
+       "durationMs": 232,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 1,
+       "startMs": 2010,
+       "durationMs": 221,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 2,
+       "startMs": 4522,
+       "durationMs": 231,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 4,
+       "startMs": 2416,
+       "durationMs": 223,
+       "othersRunning": 16
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 3,
+       "startMs": 4765,
+       "durationMs": 223,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 0,
+       "startMs": 2648,
+       "durationMs": 220,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 12,
+       "startMs": 4995,
+       "durationMs": 224,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 6,
+       "startMs": 3053,
+       "durationMs": 247,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 14,
+       "startMs": 5226,
+       "durationMs": 221,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 10,
+       "startMs": 3363,
+       "durationMs": 218,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 9,
+       "startMs": 5455,
+       "durationMs": 228,
+       "othersRunning": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "immediate",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 5877,
+   "expected": 88,
+   "unexpected": 6,
+   "flaky": 2,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 765,
+       "durationMs": 231,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 8,
+       "startMs": 1216,
+       "durationMs": 228,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 10,
+       "startMs": 1690,
+       "durationMs": 235,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 6,
+       "startMs": 1189,
+       "durationMs": 219,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 1646,
+       "durationMs": 228,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 12,
+       "startMs": 2155,
+       "durationMs": 371,
+       "othersRunning": 10
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 4,
+       "startMs": 1596,
+       "durationMs": 217,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 11,
+       "startMs": 2120,
+       "durationMs": 411,
+       "othersRunning": 10
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 15,
+       "startMs": 2853,
+       "durationMs": 334,
+       "othersRunning": 13
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 2058,
+       "durationMs": 275,
+       "othersRunning": 6
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 14,
+       "startMs": 2840,
+       "durationMs": 322,
+       "othersRunning": 14
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 19,
+       "startMs": 3437,
+       "durationMs": 231,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 1,
+       "startMs": 2661,
+       "durationMs": 219,
+       "othersRunning": 10
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 17,
+       "startMs": 3296,
+       "durationMs": 224,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 20,
+       "startMs": 3740,
+       "durationMs": 233,
+       "othersRunning": 12
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "unexpected",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 16,
+       "startMs": 3360,
+       "durationMs": 224,
+       "othersRunning": 11
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 21,
+       "startMs": 3795,
+       "durationMs": 239,
+       "othersRunning": 13
+      },
+      {
+       "retry": 2,
+       "status": "failed",
+       "worker": 24,
+       "startMs": 4279,
+       "durationMs": 230,
+       "othersRunning": 13
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 3,
+       "startMs": 3851,
+       "durationMs": 222,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "failed",
+       "worker": 25,
+       "startMs": 4293,
+       "durationMs": 233,
+       "othersRunning": 12
+      },
+      {
+       "retry": 2,
+       "status": "passed",
+       "worker": 28,
+       "startMs": 4739,
+       "durationMs": 229,
+       "othersRunning": 2
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 18,
+       "startMs": 4294,
+       "durationMs": 217,
+       "othersRunning": 12
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 26,
+       "startMs": 4718,
+       "durationMs": 232,
+       "othersRunning": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "strategy": "isolated",
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 5677,
+   "expected": 88,
+   "unexpected": 0,
+   "flaky": 8,
+   "skipped": 0,
+   "sensitive": [
+    {
+     "title": "05 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 5,
+       "startMs": 323,
+       "durationMs": 246,
+       "othersRunning": 8
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 10,
+       "startMs": 3136,
+       "durationMs": 235,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "17 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 0,
+       "startMs": 783,
+       "durationMs": 226,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 10,
+       "startMs": 3382,
+       "durationMs": 227,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "29 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 9,
+       "startMs": 1205,
+       "durationMs": 235,
+       "othersRunning": 18
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 12,
+       "startMs": 3639,
+       "durationMs": 237,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "41 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 1,
+       "startMs": 1430,
+       "durationMs": 226,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 14,
+       "startMs": 3899,
+       "durationMs": 234,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "53 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 2,
+       "startMs": 1821,
+       "durationMs": 224,
+       "othersRunning": 14
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 4,
+       "startMs": 4148,
+       "durationMs": 227,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "65 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 11,
+       "startMs": 2092,
+       "durationMs": 226,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 8,
+       "startMs": 4391,
+       "durationMs": 238,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "77 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 3,
+       "startMs": 2470,
+       "durationMs": 226,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 6,
+       "startMs": 4645,
+       "durationMs": 237,
+       "othersRunning": 0
+      }
+     ]
+    },
+    {
+     "title": "89 load-sensitive",
+     "outcome": "flaky",
+     "attempts": [
+      {
+       "retry": 0,
+       "status": "failed",
+       "worker": 13,
+       "startMs": 2754,
+       "durationMs": 226,
+       "othersRunning": 13
+      },
+      {
+       "retry": 1,
+       "status": "passed",
+       "worker": 7,
+       "startMs": 4897,
+       "durationMs": 231,
+       "othersRunning": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "broken": [
+  {
+   "broken": 0,
+   "strategy": "immediate",
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 3691,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 0,
+   "strategy": "isolated",
+   "repeat": 1,
+   "exit": 0,
+   "wallMs": 3730,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 8,
+   "strategy": "immediate",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 5149,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 8,
+   "strategy": "isolated",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 9630,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 24,
+   "strategy": "immediate",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 11757,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 24,
+   "strategy": "isolated",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 26398,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 96,
+   "strategy": "immediate",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 24623,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 96,
+   "strategy": "isolated",
+   "repeat": 1,
+   "exit": 1,
+   "wallMs": 105577,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 0,
+   "strategy": "immediate",
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 4050,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 0,
+   "strategy": "isolated",
+   "repeat": 2,
+   "exit": 0,
+   "wallMs": 4145,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 8,
+   "strategy": "immediate",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 5314,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 8,
+   "strategy": "isolated",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 9525,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 24,
+   "strategy": "immediate",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 7083,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 24,
+   "strategy": "isolated",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 29929,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 96,
+   "strategy": "immediate",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 17993,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 96,
+   "strategy": "isolated",
+   "repeat": 2,
+   "exit": 1,
+   "wallMs": 101495,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 0,
+   "strategy": "immediate",
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 11668,
+   "expected": 93,
+   "unexpected": 0,
+   "flaky": 3,
+   "skipped": 0,
+   "attempts": 99,
+   "retries": 3
+  },
+  {
+   "broken": 0,
+   "strategy": "isolated",
+   "repeat": 3,
+   "exit": 0,
+   "wallMs": 3999,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 8,
+   "strategy": "immediate",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 5526,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 8,
+   "strategy": "isolated",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 11065,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 24,
+   "strategy": "immediate",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 7606,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 24,
+   "strategy": "isolated",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 30112,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 96,
+   "strategy": "immediate",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 21432,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 96,
+   "strategy": "isolated",
+   "repeat": 3,
+   "exit": 1,
+   "wallMs": 103978,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 0,
+   "strategy": "immediate",
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 4058,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 0,
+   "strategy": "isolated",
+   "repeat": 4,
+   "exit": 0,
+   "wallMs": 6856,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 8,
+   "strategy": "immediate",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 5594,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 8,
+   "strategy": "isolated",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 10294,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 24,
+   "strategy": "immediate",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 7353,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 24,
+   "strategy": "isolated",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 28584,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 96,
+   "strategy": "immediate",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 19054,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 96,
+   "strategy": "isolated",
+   "repeat": 4,
+   "exit": 1,
+   "wallMs": 102382,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 0,
+   "strategy": "immediate",
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 4237,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 0,
+   "strategy": "isolated",
+   "repeat": 5,
+   "exit": 0,
+   "wallMs": 12501,
+   "expected": 96,
+   "unexpected": 0,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 96,
+   "retries": 0
+  },
+  {
+   "broken": 8,
+   "strategy": "immediate",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 6365,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 8,
+   "strategy": "isolated",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 10871,
+   "expected": 88,
+   "unexpected": 8,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 112,
+   "retries": 16
+  },
+  {
+   "broken": 24,
+   "strategy": "immediate",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 8787,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 24,
+   "strategy": "isolated",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 28355,
+   "expected": 72,
+   "unexpected": 24,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 144,
+   "retries": 48
+  },
+  {
+   "broken": 96,
+   "strategy": "immediate",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 30406,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  },
+  {
+   "broken": 96,
+   "strategy": "isolated",
+   "repeat": 5,
+   "exit": 1,
+   "wallMs": 113412,
+   "expected": 0,
+   "unexpected": 96,
+   "flaky": 0,
+   "skipped": 0,
+   "attempts": 288,
+   "retries": 192
+  }
+ ]
+}
