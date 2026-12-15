@@ -295,6 +295,7 @@ const checks: [string, boolean][] = [
   ['A is orders, B checkout, C cart, D wishlist', SHUF.meta.dependencies[DEP('A')].startsWith('orders') && SHUF.meta.dependencies[DEP('B')].startsWith('checkout') && SHUF.meta.dependencies[DEP('C')].startsWith('cart') && SHUF.meta.dependencies[DEP('D')].startsWith('wishlist')],
   ['C is in a default-mode file, D in a parallel-mode file', !read('experiments', 'shuffle', '06-cart.spec.ts').includes('configure') && read('experiments', 'shuffle', '07-wishlist.spec.ts').includes("test.describe.configure({ mode: 'parallel' });")],
   ['B: maintenance mode on from the admin file', read('experiments', 'shuffle', '12-admin.spec.ts').includes("'maintenance', 'on'") && read('experiments', 'shuffle', '05-checkout.spec.ts').includes("getRecord('maintenance')).toBeNull()")],
+  ['the number after --shuffle is the seed', read('scripts', 'run-shuffle.mjs').includes("['--shuffle', String(seed)]")],
   ['cart: add item before remove item in all 200 shuffled runs', SHUF.shuffled.every((r) => r.testOrder.indexOf('cart: add item') < r.testOrder.indexOf('cart: remove item'))],
   ['preprocess applies skip, fixme, fail or exclude', REPORTER.includes("type Action = 'skip' | 'fixme' | 'fail' | 'exclude';") && REPORTER.includes('async preprocess(')],
   ['fixme does what skip does', QFIXME.exit === 0 && QFIXME.jsonReport!.skipped === 4 && QFIXME.bodiesRun === 8],
@@ -697,7 +698,7 @@ const steps: Step[] = [
   {
     ch: 'Shuffle (1.64)',
     cap: 'npx playwright test --shuffle 17',
-    say: 'Shuffle, from one sixty-four, runs the tests in a random order from a seed, and the same seed gives the same order again.',
+    say: 'Shuffle, from one sixty-four, runs a suite in a random order, and the number on the command line is the seed for that order.',
     act: async (S) => {
       await S('clear');
       await S('term', 't', 'terminal', 'pass', 'big');
