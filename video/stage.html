@@ -256,12 +256,15 @@ window.S = {
   append(sel, html) { document.querySelector(sel).insertAdjacentHTML('beforeend', html); },
   chart(title, sub, cls) { main.appendChild(el('div', 'chart' + (cls ? ' ' + cls : ''), `<h3>${title}</h3><div class="sub">${sub}</div>`)); },
   group(text) { main.querySelector('.chart').appendChild(el('div', 'group', text)); },
-  async bar(label, value, max, color, note) {
+  // settled: draw the final state at once, for a row the viewer already saw on an earlier chart
+  async bar(label, value, max, color, note, settled) {
     const row = el('div', 'row', `<span class="lab">${label}</span><span class="track"><div class="fill" style="background:${COLORS[color]}"></div></span><span class="val">0</span>`);
+    if (settled) { row.style.animation = 'none'; row.querySelector('.fill').style.transition = 'none'; }
     main.querySelector('.chart').appendChild(row);
-    await sleep(60);
+    if (!settled) await sleep(60);
     row.querySelector('.fill').style.width = (value / max) * 100 + '%';
-    await count(row.querySelector('.val'), 0, value, 900);
+    if (settled) row.querySelector('.val').textContent = fmt(value);
+    else await count(row.querySelector('.val'), 0, value, 900);
     if (note) row.querySelector('.val').innerHTML = `${fmt(value)} <span class="w">${note}</span>`;
   },
   // Fastest to slowest: solid up to min, faded from min to max

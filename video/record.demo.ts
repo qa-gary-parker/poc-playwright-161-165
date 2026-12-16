@@ -339,8 +339,9 @@ const retryTimeline = (S: Stage, r: LoadRun, title: string) => S('timeline', tit
   r.sensitive.map((t) => [`test ${t.title.slice(0, 2)}`, t.attempts.map((a) => [a.startMs, a.durationMs, attemptColor(a.status)]), outcome(t.outcome)]), 6000);
 const lockTimeline = (S: Stage, m: string, title: string) => S('timeline', title, `results/locks.json · run 1 of 5 · the 16 settings tests · grey: not run`,
   lockRun(m).settingsAttempts.map((a) => [a.title, [[a.startMs, Math.max(a.durationMs, 40), attemptColor(a.status)]], a.status === 'passed' ? '<span class="g">passed</span>' : a.status === 'skipped' ? '<span class="m">not run</span>' : '<span class="r">failed</span>']), 5000, 'dense');
-const lockBar = (S: Stage, label: string, m: string, color: string) => S('bar', label, sec(LM(m).medianWallMs), 22, color, `s · ${green(LM(m).exitCodes)}/5 green`);
-const lockChart = async (S: Stage, upTo: number) => {
+const lockBar = (S: Stage, label: string, m: string, color: string, settled = false) => S('bar', label, sec(LM(m).medianWallMs), 22, color, `s · ${green(LM(m).exitCodes)}/5 green`, settled);
+// Rows before `shown` were on an earlier chart: they appear settled, so only the new rows count up
+const lockChart = async (S: Stage, upTo: number, shown: number) => {
   await S('clear');
   await S('chart', 'Wall time, median of 5 runs', 'results/locks.json · 64 tests · 8 workers', 'wide');
   const rows: [string, string, string][] = [
@@ -350,7 +351,7 @@ const lockChart = async (S: Stage, upTo: number) => {
     ['serial mode in each file', 'serial-files', 'fail'],
     ['16 settings tests, one file', 'one-file', 'blue'],
   ];
-  for (const [label, m, color] of rows.slice(0, upTo)) await lockBar(S, label, m, color);
+  for (const [i, [label, m, color]] of rows.slice(0, upTo).entries()) await lockBar(S, label, m, color, i < shown);
 };
 const shuffleGrid = (S: Stage, w: number) => S('grid', `--shuffle, seeds 1 to 100, ${w} worker${w > 1 ? 's' : ''}`, 'results/shuffle.json · red: the dependent test failed with that seed', [['seed 1 → 100', 100]],
   [
@@ -646,7 +647,7 @@ const steps: Step[] = [
   {
     cap: 'The usual fix, workers: 1 · passed · 20.9 s',
     say: 'The usual fix is one worker. It passed, and took twenty point nine seconds.',
-    act: (S) => lockChart(S, 2),
+    act: (S) => lockChart(S, 2, 0),
   },
   {
     cap: "{ lock: 'settings' }: one option on the test",
@@ -670,7 +671,7 @@ const steps: Step[] = [
   {
     cap: 'Lock: 5.2 s · workers: 1: 20.9 s · about a quarter of the time',
     say: 'All sixteen passed in every run, in a median of five point two seconds. That is about a quarter of the time of one worker.',
-    act: (S) => lockChart(S, 3),
+    act: (S) => lockChart(S, 3, 2),
   },
   {
     cap: 'Serial mode in each file: 3 failed · 5 to 7 not run',
@@ -683,7 +684,7 @@ const steps: Step[] = [
   {
     cap: 'All 16 settings tests in one file: passed · 5.7 s',
     say: 'Moving all sixteen into one file passed in five point seven seconds, but it groups tests by the state they touch, not by the feature they test.',
-    act: (S) => lockChart(S, 5),
+    act: (S) => lockChart(S, 5, 3),
   },
   {
     cap: "{ lock: '-exclusive-' }, from 1.65: passed · 6.5 s",
