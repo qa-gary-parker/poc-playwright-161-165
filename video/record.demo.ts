@@ -1206,6 +1206,13 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
     if (await page.evaluate(() => { const r = document.createRange(); r.selectNodeContents(document.getElementById('cap')!); return r.getClientRects().length > 1; })) wrapped.push(`step ${i + 1}: ${step.cap}`);
     await S('fresh');
     await step.act?.(S, page);
+    // The screencast can skip the last paint before the page goes idle, which holds a stale frame
+    if (cdp) {
+      const t = Date.now();
+      const file = path.join(frameDir, `settled-${String(i).padStart(3, '0')}.jpg`);
+      await page.screenshot({ path: file, type: 'jpeg', quality: 92, scale: 'css' });
+      frames.push({ t, file });
+    }
     const gap = HQ ? (steps[i + 1]?.ch || i === steps.length - 1 ? GAP_OUT : GAP_IN) : GAP;
     await page.waitForTimeout(Math.max(HOLD, clips[i].seconds * 1000 + gap - (Date.now() - began)));
     noStall(`step ${i + 1}`);
@@ -1236,6 +1243,7 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
     await cdp!.send('Page.stopScreencast');
     await context.close();
     // Frames arrive only when the page changes: hold each until the next one.
+    frames.sort((a, b) => a.t - b.t);
     const list = frames.map((f, i) => {
       const end = i + 1 < frames.length ? frames[i + 1].t : start + length * 1000;
       return `file '${f.file}'\nduration ${(Math.max(1, end - Math.max(f.t, start)) / 1000).toFixed(4)}`;
