@@ -24,6 +24,8 @@ const GAP_IN = 380; // HQ: pause within a chapter
 const GAP_OUT = 1000; // HQ: pause before a new chapter
 // A step whose actions outlast its narration still shows its final state this long before the next step
 const HOLD = 1200;
+// A line may start this many seconds late. More is silence on a still screen, so the take fails.
+const MAX_LATE = 1.5;
 // FAST=1: no narration, one screenshot per step in out/frames, no video
 const FAST = !!process.env.FAST;
 // PLAN=1: render the narration, write the predicted out/narration.tsv and out/chapters.txt, no recording
@@ -137,6 +139,7 @@ const SPOKEN: [string, number, number][] = [
   ['load-sensitive tests per run', RET.load[0].sensitive.length, 8],
   ['immediate: load-sensitive tests failed', IMM.failed, 30],
   ['load-sensitive tests over 5 runs', IMM.sensitiveTests, 40],
+  ['8 tests in 5 runs', RET.load[0].sensitive.length * IMM.exitCodes.length, 40],
   ['runs per strategy', IMM.exitCodes.length, 5],
   ['immediate: runs that exit 0', green(IMM.exitCodes), 0],
   ['isolated: load-sensitive tests failed', ISO.failed, 0],
@@ -380,11 +383,11 @@ const steps: Step[] = [
       Array.from({ length: 8 }, (_, r) => [`${pad2(r * 12)} to ${pad2(r * 12 + 11)}`, Array.from({ length: 12 }, (_, i) => (i === 5 ? 'S' : 'K')).join(''), ''])),
   },
   {
-    cap: "retryStrategy: 'immediate', the default · 30 of 40 failed",
-    say: 'With the default retries, thirty of the forty load-sensitive tests in five runs still failed. All five runs went red.',
+    cap: '8 tests × 5 runs = 40 results · default retries: 30 failed',
+    say: 'I ran the suite five times. Eight tests in five runs is forty results. With the default retries, thirty of those forty still failed, and all five runs went red.',
     act: async (S) => {
       await S('clear');
-      await S('card', `<h1>The same suite, 5 runs each</h1><div class="cols"><div class="col"><b class="r">${IMM.failed} of ${IMM.sensitiveTests} failed</b><span>retryStrategy: 'immediate', the default<br>${green(IMM.exitCodes)} of 5 runs green</span></div></div>`);
+      await S('card', `<h1>${RET.load[0].sensitive.length} tests × ${IMM.exitCodes.length} runs = ${IMM.sensitiveTests} results</h1><div class="cols"><div class="col"><b class="r">${IMM.failed} of ${IMM.sensitiveTests} failed</b><span>retryStrategy: 'immediate', the default<br>${green(IMM.exitCodes)} of 5 runs green</span></div></div>`);
     },
   },
   {
@@ -762,17 +765,17 @@ const steps: Step[] = [
     act: (S) => S('gridrows', [0, 1, 2, 3]),
   },
   {
-    cap: 'C: its two tests ran in file order in all 200 shuffled runs',
-    say: 'Shuffle reordered the files, and the tests inside the parallel mode file. It did not reorder a default mode file. In all two hundred shuffled runs, the two tests of C ran in file order.',
-    act: (S) => S('gridrows', [2]),
-  },
-  {
     cap: '4 workers: 89 failed · A 54 · B 43 · D 48 · C 0',
     say: 'With four workers, eighty-nine runs failed again. A fifty-four, B forty-three, D forty-eight, and C still zero.',
     act: async (S) => {
       await S('clear');
       await shuffleGrid(S, 4);
     },
+  },
+  {
+    cap: 'C: its two tests ran in file order in all 200 shuffled runs',
+    say: 'Shuffle reordered the files, and the tests inside the parallel mode file. It did not reorder a default mode file. In all two hundred shuffled runs, the two tests of C ran in file order.',
+    act: (S) => S('gridrows', [2]),
   },
   {
     cap: 'A failure is only useful if the seed replays it',
@@ -1062,8 +1065,7 @@ const steps: Step[] = [
     act: async (S) => {
       await S('clear');
       await S('term', 't', 'terminal', 'pass', 'big');
-      await S('type', 't', 'git clone https://github.com/qa-gary-parker/poc-playwright-161-165');
-      await S('type', 't', 'npm ci && npx playwright install chromium');
+      await S('code', 't', 'git clone https://github.com/qa-gary-parker/poc-playwright-161-165\nnpm ci && npx playwright install chromium', 'cmd');
       await S('type', 't', 'npm run measure');
     },
   },
@@ -1180,6 +1182,13 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
   const start = Date.now();
   const at = () => (Date.now() - start) / 1000;
   const cues: { at: number; wav: string; say: string }[] = [];
+  const gapAfter = (i: number) => (HQ ? (steps[i + 1]?.ch || i === steps.length - 1 ? GAP_OUT : GAP_IN) : GAP);
+  const cue = (i: number, say: string) => {
+    const now = at();
+    const late = i && !FAST ? now - cues[i - 1].at - clips[i - 1].seconds - gapAfter(i - 1) / 1000 : 0;
+    if (late > MAX_LATE) throw new Error(`line ${i + 1} starts ${late.toFixed(1)} s late ("${say.slice(0, 50)}"): shorten the actions of the step before it, or record again if the take stalled`);
+    cues.push({ at: now, wav: clips[i].wav, say });
+  };
   const chapters: string[] = [];
   let chapter = 0;
   // A system sleep freezes the take but not the clock, which leaves a silent gap in the video: fail the take instead
@@ -1202,7 +1211,7 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
       chapters.push(`${chapter === 1 ? '0:00' : `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`} ${step.ch}`);
     }
     const began = Date.now();
-    cues.push({ at: at(), wav: clips[i].wav, say: step.say });
+    cue(i, step.say);
     await S('caption', step.cap);
     if (await page.evaluate(() => { const r = document.createRange(); r.selectNodeContents(document.getElementById('cap')!); return r.getClientRects().length > 1; })) wrapped.push(`step ${i + 1}: ${step.cap}`);
     await S('fresh');
@@ -1214,8 +1223,7 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
       await page.screenshot({ path: file, type: 'jpeg', quality: 92, scale: 'css' });
       frames.push({ t, file });
     }
-    const gap = HQ ? (steps[i + 1]?.ch || i === steps.length - 1 ? GAP_OUT : GAP_IN) : GAP;
-    await page.waitForTimeout(Math.max(HOLD, clips[i].seconds * 1000 + gap - (Date.now() - began)));
+    await page.waitForTimeout(Math.max(HOLD, clips[i].seconds * 1000 + gapAfter(i) - (Date.now() - began)));
     noStall(`step ${i + 1}`);
     if (FAST) {
       await page.waitForTimeout(1000);
@@ -1227,7 +1235,7 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
     ['write-up', 'garyparker.dev/blog/\nplaywright-161-165-suite-health'],
     ['source', 'github.com/qa-gary-parker/\npoc-playwright-161-165'],
   ], `retryStrategy 'isolated': ${ISO.failed} of ${ISO.sensitiveTests} load-sensitive tests failed · 'immediate': ${IMM.failed} of ${IMM.sensitiveTests} · 5 runs each`);
-  cues.push({ at: at(), wav: clips[steps.length].wav, say: END_SAY });
+  cue(steps.length, END_SAY);
   if (FAST) {
     await page.screenshot({ path: path.join(outDir, 'frames', 'end.png') });
     await context.close();
