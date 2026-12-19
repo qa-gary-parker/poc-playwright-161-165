@@ -241,3 +241,12 @@ npm run summary   # rebuilds results/summary.md from the JSON files
 ## License
 
 MIT
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Playwright 1.61-1.65: Isolated Retries Cut Failed Tests From 30 to 0](https://garyparker.dev/blog/playwright-161-165-suite-health)
+- Video: [youtu.be/SD3-8nSN-5M](https://youtu.be/SD3-8nSN-5M)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
